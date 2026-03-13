@@ -1,0 +1,12 @@
+stages:
+- build
+
+dev:
+  stage: build
+  script:
+  - ./make_joint.bat
+  only:
+  - dev
+  tags:
+    ['win10']
+

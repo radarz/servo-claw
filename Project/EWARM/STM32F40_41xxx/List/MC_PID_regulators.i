@@ -1,0 +1,15368 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+
+   
+
+
+   
+
+
+ 
+ 
+ 
+
+
+  
+ 
+ 
+
+
+ 
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+ 
+ 
+  
+ 
+
+
+ 
+ 
+
+            
+
+  
+ 
+ 
+                               
+
+ 
+
+  
+  
+
+
+ 
+
+ 
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+ 
+
+
+  
+
+
+ 
+  
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+            
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+typedef enum IRQn
+{
+ 
+  NonMaskableInt_IRQn         = -14,     
+  MemoryManagement_IRQn       = -12,     
+  BusFault_IRQn               = -11,     
+  UsageFault_IRQn             = -10,     
+  SVCall_IRQn                 = -5,      
+  DebugMonitor_IRQn           = -4,      
+  PendSV_IRQn                 = -2,      
+  SysTick_IRQn                = -1,      
+ 
+  WWDG_IRQn                   = 0,       
+  PVD_IRQn                    = 1,       
+  TAMP_STAMP_IRQn             = 2,       
+  RTC_WKUP_IRQn               = 3,       
+  FLASH_IRQn                  = 4,       
+  RCC_IRQn                    = 5,       
+  EXTI0_IRQn                  = 6,       
+  EXTI1_IRQn                  = 7,       
+  EXTI2_IRQn                  = 8,       
+  EXTI3_IRQn                  = 9,       
+  EXTI4_IRQn                  = 10,      
+  DMA1_Stream0_IRQn           = 11,      
+  DMA1_Stream1_IRQn           = 12,      
+  DMA1_Stream2_IRQn           = 13,      
+  DMA1_Stream3_IRQn           = 14,      
+  DMA1_Stream4_IRQn           = 15,      
+  DMA1_Stream5_IRQn           = 16,      
+  DMA1_Stream6_IRQn           = 17,      
+  ADC_IRQn                    = 18,      
+
+  CAN1_TX_IRQn                = 19,      
+  CAN1_RX0_IRQn               = 20,      
+  CAN1_RX1_IRQn               = 21,      
+  CAN1_SCE_IRQn               = 22,      
+  EXTI9_5_IRQn                = 23,      
+  TIM1_BRK_TIM9_IRQn          = 24,      
+  TIM1_UP_TIM10_IRQn          = 25,      
+  TIM1_TRG_COM_TIM11_IRQn     = 26,      
+  TIM1_CC_IRQn                = 27,      
+  TIM2_IRQn                   = 28,      
+  TIM3_IRQn                   = 29,      
+  TIM4_IRQn                   = 30,      
+  I2C1_EV_IRQn                = 31,      
+  I2C1_ER_IRQn                = 32,      
+  I2C2_EV_IRQn                = 33,      
+  I2C2_ER_IRQn                = 34,      
+  SPI1_IRQn                   = 35,      
+  SPI2_IRQn                   = 36,      
+  USART1_IRQn                 = 37,      
+  USART2_IRQn                 = 38,      
+  USART3_IRQn                 = 39,      
+  EXTI15_10_IRQn              = 40,      
+  RTC_Alarm_IRQn              = 41,      
+  OTG_FS_WKUP_IRQn            = 42,      
+  TIM8_BRK_TIM12_IRQn         = 43,      
+  TIM8_UP_TIM13_IRQn          = 44,      
+  TIM8_TRG_COM_TIM14_IRQn     = 45,      
+  TIM8_CC_IRQn                = 46,      
+  DMA1_Stream7_IRQn           = 47,      
+  FSMC_IRQn                   = 48,      
+  SDIO_IRQn                   = 49,      
+  TIM5_IRQn                   = 50,      
+  SPI3_IRQn                   = 51,      
+  UART4_IRQn                  = 52,      
+  UART5_IRQn                  = 53,      
+  TIM6_DAC_IRQn               = 54,      
+  TIM7_IRQn                   = 55,      
+  DMA2_Stream0_IRQn           = 56,      
+  DMA2_Stream1_IRQn           = 57,      
+  DMA2_Stream2_IRQn           = 58,      
+  DMA2_Stream3_IRQn           = 59,      
+  DMA2_Stream4_IRQn           = 60,      
+  ETH_IRQn                    = 61,      
+  ETH_WKUP_IRQn               = 62,      
+  CAN2_TX_IRQn                = 63,      
+  CAN2_RX0_IRQn               = 64,      
+  CAN2_RX1_IRQn               = 65,      
+  CAN2_SCE_IRQn               = 66,      
+  OTG_FS_IRQn                 = 67,      
+  DMA2_Stream5_IRQn           = 68,      
+  DMA2_Stream6_IRQn           = 69,      
+  DMA2_Stream7_IRQn           = 70,      
+  USART6_IRQn                 = 71,      
+  I2C3_EV_IRQn                = 72,      
+  I2C3_ER_IRQn                = 73,      
+  OTG_HS_EP1_OUT_IRQn         = 74,      
+  OTG_HS_EP1_IN_IRQn          = 75,      
+  OTG_HS_WKUP_IRQn            = 76,      
+  OTG_HS_IRQn                 = 77,      
+  DCMI_IRQn                   = 78,      
+  CRYP_IRQn                   = 79,      
+  HASH_RNG_IRQn               = 80,      
+  FPU_IRQn                    = 81       
+
+    
+
+   
+
+
+
+
+} IRQn_Type;
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ #pragma system_include   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+ 
+ 
+
+  #pragma system_include
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+ 
+
+
+  #pragma system_include
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+                 
+
+
+
+  
+
+                 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+   
+
+
+
+                 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  #pragma system_include
+
+ 
+ 
+ 
+
+
+  #pragma system_include
+
+ 
+
+   
+
+ 
+
+   #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+   
+
+  
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+   
+
+
+
+
+
+
+ 
+  #pragma language = save 
+  #pragma language = extended
+  #pragma language = restore
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+                 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+                 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+                 
+
+
+
+
+
+
+ 
+ 
+
+
+  #pragma system_include
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+
+                                 
+
+
+
+
+
+                                 
+
+
+
+
+
+
+
+
+                 
+
+                 
+
+                 
+
+                 
+                 
+
+
+
+                 
+                                 
+
+
+  #pragma language=save
+  #pragma language=extended
+  typedef long long _Longlong;
+  typedef unsigned long long _ULonglong;
+  #pragma language=restore
+
+  typedef unsigned short int _Wchart;
+  typedef unsigned short int _Wintt;
+
+
+
+                 
+
+typedef signed int  _Ptrdifft;
+typedef unsigned int     _Sizet;
+
+ 
+
+                 
+  typedef _VA_LIST __Va_list;
+
+
+__intrinsic __nounwind void __iar_Atexit(void (*)(void));
+
+
+  typedef struct
+  {        
+    unsigned int _Wchar;
+    unsigned int _State;
+  } _Mbstatet;
+
+
+
+
+
+typedef struct
+{        
+  _Longlong _Off;     
+  _Mbstatet _Wstate;
+} _Fpost;
+
+
+
+
+                 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  #pragma system_include
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+  
+ 
+
+   
+
+
+  
+
+
+
+
+
+  #pragma language=save 
+  #pragma language=extended
+  __intrinsic __nounwind void __iar_dlib_perthread_initialize(void  *);
+  __intrinsic __nounwind void  *__iar_dlib_perthread_allocate(void);
+  __intrinsic __nounwind void __iar_dlib_perthread_destroy(void);
+  __intrinsic __nounwind void __iar_dlib_perthread_deallocate(void  *);
+
+
+
+  #pragma segment = "__DLIB_PERTHREAD" 
+  #pragma segment = "__DLIB_PERTHREAD_init" 
+
+
+
+
+
+
+
+
+
+   
+  void  *__iar_dlib_perthread_access(void  *);
+  #pragma language=restore
+
+
+
+
+
+
+
+
+     
+  
+
+
+
+   
+
+  
+
+
+  
+  typedef void *__iar_Rmtx;
+  
+  
+  __intrinsic __nounwind void __iar_system_Mtxinit(__iar_Rmtx *m);
+  __intrinsic __nounwind void __iar_system_Mtxdst(__iar_Rmtx *m);
+  __intrinsic __nounwind void __iar_system_Mtxlock(__iar_Rmtx *m);
+  __intrinsic __nounwind void __iar_system_Mtxunlock(__iar_Rmtx *m);
+
+  __intrinsic __nounwind void __iar_file_Mtxinit(__iar_Rmtx *m);
+  __intrinsic __nounwind void __iar_file_Mtxdst(__iar_Rmtx *m);
+  __intrinsic __nounwind void __iar_file_Mtxlock(__iar_Rmtx *m);
+  __intrinsic __nounwind void __iar_file_Mtxunlock(__iar_Rmtx *m);
+
+  
+ 
+  __intrinsic __nounwind void __iar_clearlocks(void);
+
+
+
+  
+
+
+
+  
+
+
+  typedef unsigned _Once_t;
+
+  
+
+
+
+
+
+
+
+
+                 
+
+
+                 
+  
+  
+    
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Locksyslock_Locale(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Locksyslock_Malloc(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Locksyslock_Stream(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Locksyslock_Debug(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Locksyslock_StaticGuard(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Locksyslock(unsigned int);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlocksyslock_Locale(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlocksyslock_Malloc(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlocksyslock_Stream(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlocksyslock_Debug(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlocksyslock_StaticGuard(void);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlocksyslock(unsigned int);
+
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Initdynamicfilelock(__iar_Rmtx *);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Dstdynamicfilelock(__iar_Rmtx *);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Lockdynamicfilelock(__iar_Rmtx *);
+  _Pragma("object_attribute = __weak") __intrinsic __nounwind void __iar_Unlockdynamicfilelock(__iar_Rmtx *);
+  
+  
+
+                 
+
+
+                 
+
+
+
+
+
+
+
+ 
+
+
+ 
+  typedef signed char   int8_t;
+  typedef unsigned char uint8_t;
+
+  typedef signed short int   int16_t;
+  typedef unsigned short int uint16_t;
+
+  typedef signed int   int32_t;
+  typedef unsigned int uint32_t;
+
+  #pragma language=save
+  #pragma language=extended
+  typedef signed long long int   int64_t;
+  typedef unsigned long long int uint64_t;
+  #pragma language=restore
+
+
+ 
+typedef signed char   int_least8_t;
+typedef unsigned char uint_least8_t;
+
+typedef signed short int   int_least16_t;
+typedef unsigned short int uint_least16_t;
+
+typedef signed int   int_least32_t;
+typedef unsigned int uint_least32_t;
+
+ 
+  #pragma language=save
+  #pragma language=extended
+  typedef signed long long int int_least64_t;
+  #pragma language=restore
+  #pragma language=save
+  #pragma language=extended
+  typedef unsigned long long int uint_least64_t;
+  #pragma language=restore
+
+
+
+ 
+typedef signed int   int_fast8_t;
+typedef unsigned int uint_fast8_t;
+
+typedef signed int   int_fast16_t;
+typedef unsigned int uint_fast16_t;
+
+typedef signed int   int_fast32_t;
+typedef unsigned int uint_fast32_t;
+
+  #pragma language=save
+  #pragma language=extended
+  typedef signed long long int int_fast64_t;
+  #pragma language=restore
+  #pragma language=save
+  #pragma language=extended
+  typedef unsigned long long int uint_fast64_t;
+  #pragma language=restore
+
+ 
+#pragma language=save
+#pragma language=extended
+typedef signed long long int   intmax_t;
+typedef unsigned long long int uintmax_t;
+#pragma language=restore
+
+
+ 
+typedef signed long int   intptr_t;
+typedef unsigned long int uintptr_t;
+
+ 
+typedef int __data_intptr_t; typedef unsigned int __data_uintptr_t;
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+#pragma system_include
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+  #pragma system_include
+
+
+
+ 
+
+
+
+#pragma language=save
+#pragma language=extended
+
+__intrinsic __nounwind void    __no_operation(void);
+
+__intrinsic __nounwind void    __disable_interrupt(void);
+__intrinsic __nounwind void    __enable_interrupt(void);
+
+typedef unsigned long __istate_t;
+
+__intrinsic __nounwind __istate_t __get_interrupt_state(void);
+__intrinsic __nounwind void __set_interrupt_state(__istate_t);
+
+
+ 
+__intrinsic __nounwind unsigned long __get_PSR( void );
+__intrinsic __nounwind unsigned long __get_IPSR( void );
+__intrinsic __nounwind unsigned long __get_MSP( void );
+__intrinsic __nounwind void          __set_MSP( unsigned long );
+__intrinsic __nounwind unsigned long __get_PSP( void );
+__intrinsic __nounwind void          __set_PSP( unsigned long );
+__intrinsic __nounwind unsigned long __get_PRIMASK( void );
+__intrinsic __nounwind void          __set_PRIMASK( unsigned long );
+__intrinsic __nounwind unsigned long __get_CONTROL( void );
+__intrinsic __nounwind void          __set_CONTROL( unsigned long );
+
+
+ 
+__intrinsic __nounwind unsigned long __get_FAULTMASK( void );
+__intrinsic __nounwind void          __set_FAULTMASK(unsigned long);
+__intrinsic __nounwind unsigned long __get_BASEPRI( void );
+__intrinsic __nounwind void          __set_BASEPRI( unsigned long );
+
+
+__intrinsic __nounwind void __disable_fiq(void);
+__intrinsic __nounwind void __enable_fiq(void);
+
+
+ 
+
+__intrinsic __nounwind unsigned long __SWP( unsigned long, volatile unsigned long * );
+__intrinsic __nounwind unsigned char __SWPB( unsigned char, volatile unsigned char * );
+
+typedef unsigned long __ul;
+
+
+ 
+__intrinsic __nounwind void          __MCR( unsigned __constrange(0,15) coproc, unsigned __constrange(0,8) opcode_1, __ul src,
+                                 unsigned __constrange(0,15) CRn, unsigned __constrange(0,15) CRm, unsigned __constrange(0,8) opcode_2 );
+__intrinsic __nounwind unsigned long __MRC( unsigned __constrange(0,15) coproc, unsigned __constrange(0,8) opcode_1,
+                                 unsigned __constrange(0,15) CRn, unsigned __constrange(0,15) CRm, unsigned __constrange(0,8) opcode_2 );
+__intrinsic __nounwind void          __MCR2( unsigned __constrange(0,15) coproc, unsigned __constrange(0,8) opcode_1, __ul src,
+                                  unsigned __constrange(0,15) CRn, unsigned __constrange(0,15) CRm, unsigned __constrange(0,8) opcode_2 );
+__intrinsic __nounwind unsigned long __MRC2( unsigned __constrange(0,15) coproc, unsigned __constrange(0,8) opcode_1,
+                                  unsigned __constrange(0,15) CRn, unsigned __constrange(0,15) CRm, unsigned __constrange(0,8) opcode_2 );
+
+ 
+__intrinsic __nounwind void __LDC( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src);
+__intrinsic __nounwind void __LDCL( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src);
+__intrinsic __nounwind void __LDC2( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src);
+__intrinsic __nounwind void __LDC2L( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src);
+
+ 
+__intrinsic __nounwind void __STC( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst);
+__intrinsic __nounwind void __STCL( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst);
+__intrinsic __nounwind void __STC2( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst);
+__intrinsic __nounwind void __STC2L( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst);
+
+ 
+__intrinsic __nounwind void __LDC_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src,
+                              unsigned __constrange(0,255) option);
+
+__intrinsic __nounwind void __LDCL_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src,
+                               unsigned __constrange(0,255) option);
+
+__intrinsic __nounwind void __LDC2_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src,
+                               unsigned __constrange(0,255) option);
+
+__intrinsic __nounwind void __LDC2L_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul const *src,
+                                unsigned __constrange(0,255) option);
+
+ 
+__intrinsic __nounwind void __STC_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst,
+                              unsigned __constrange(0,255) option);
+
+__intrinsic __nounwind void __STCL_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst,
+                               unsigned __constrange(0,255) option);
+
+__intrinsic __nounwind void __STC2_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst,
+                               unsigned __constrange(0,255) option);
+
+__intrinsic __nounwind void __STC2L_noidx( unsigned __constrange(0,15) coproc, unsigned __constrange(0,15) CRn, volatile __ul *dst,
+                                unsigned __constrange(0,255) option);
+
+ 
+__intrinsic __nounwind unsigned long __get_APSR( void );
+__intrinsic __nounwind void          __set_APSR( unsigned long );
+
+ 
+__intrinsic __nounwind unsigned long __get_FPSCR( void );
+__intrinsic __nounwind void __set_FPSCR( unsigned long );
+
+ 
+__intrinsic __nounwind unsigned char __CLZ( unsigned long );
+
+ 
+__intrinsic __nounwind signed long __QADD( signed long, signed long );
+__intrinsic __nounwind signed long __QDADD( signed long, signed long );
+__intrinsic __nounwind signed long __QSUB( signed long, signed long );
+__intrinsic __nounwind signed long __QDSUB( signed long, signed long );
+
+__intrinsic __nounwind signed long __QDOUBLE( signed long );
+
+__intrinsic __nounwind int         __QFlag( void );
+__intrinsic __nounwind void __reset_Q_flag( void );
+
+__intrinsic __nounwind int         __QCFlag( void );
+__intrinsic __nounwind void __reset_QC_flag( void );
+
+__intrinsic __nounwind signed long __SMUL( signed short, signed short );
+
+ 
+__intrinsic __nounwind unsigned long __REV( unsigned long );
+__intrinsic __nounwind signed long __REVSH( short );
+
+__intrinsic __nounwind unsigned long __REV16( unsigned long );
+__intrinsic __nounwind unsigned long __RBIT( unsigned long );
+
+__intrinsic __nounwind unsigned char  __LDREXB( volatile unsigned char const * );
+__intrinsic __nounwind unsigned short __LDREXH( volatile unsigned short const * );
+__intrinsic __nounwind unsigned long  __LDREX ( volatile unsigned long const * );
+__intrinsic __nounwind unsigned long long __LDREXD( volatile unsigned long long const * );
+
+__intrinsic __nounwind unsigned long  __STREXB( unsigned char, volatile unsigned char * );
+__intrinsic __nounwind unsigned long  __STREXH( unsigned short, volatile unsigned short * );
+__intrinsic __nounwind unsigned long  __STREX ( unsigned long, volatile unsigned long * );
+__intrinsic __nounwind unsigned long  __STREXD( unsigned long long, volatile unsigned long long * );
+
+__intrinsic __nounwind void __CLREX( void );
+
+__intrinsic __nounwind void __SEV( void );
+__intrinsic __nounwind void __WFE( void );
+__intrinsic __nounwind void __WFI( void );
+__intrinsic __nounwind void __YIELD( void );
+
+__intrinsic __nounwind void __PLI( volatile void const * );
+__intrinsic __nounwind void __PLD( volatile void const * );
+__intrinsic __nounwind void __PLDW( volatile void const * );
+
+__intrinsic __nounwind   signed long __SSAT     (unsigned long val,
+                                      unsigned int __constrange( 1, 32 ) sat );
+__intrinsic __nounwind unsigned long __USAT     (unsigned long val,
+                                      unsigned int __constrange( 0, 31 ) sat );
+
+
+
+ 
+__intrinsic __nounwind unsigned long __SEL( unsigned long op1, unsigned long op2 );
+
+__intrinsic __nounwind unsigned long __SADD8    (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SADD16   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SSUB8    (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SSUB16   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SADDSUBX (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SSUBADDX (unsigned long pair1, unsigned long pair2);
+
+__intrinsic __nounwind unsigned long __SHADD8   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SHADD16  (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SHSUB8   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SHSUB16  (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SHADDSUBX(unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __SHSUBADDX(unsigned long pair1, unsigned long pair2);
+
+__intrinsic __nounwind unsigned long __QADD8    (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __QADD16   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __QSUB8    (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __QSUB16   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __QADDSUBX (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __QSUBADDX (unsigned long pair1, unsigned long pair2);
+
+__intrinsic __nounwind unsigned long __UADD8    (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UADD16   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __USUB8    (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __USUB16   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UADDSUBX (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __USUBADDX (unsigned long pair1, unsigned long pair2);
+
+__intrinsic __nounwind unsigned long __UHADD8   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UHADD16  (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UHSUB8   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UHSUB16  (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UHADDSUBX(unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UHSUBADDX(unsigned long pair1, unsigned long pair2);
+
+__intrinsic __nounwind unsigned long __UQADD8   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UQADD16  (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UQSUB8   (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UQSUB16  (unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UQADDSUBX(unsigned long pair1, unsigned long pair2);
+__intrinsic __nounwind unsigned long __UQSUBADDX(unsigned long pair1, unsigned long pair2);
+
+__intrinsic __nounwind unsigned long __USAD8(unsigned long x, unsigned long y );
+__intrinsic __nounwind unsigned long __USADA8(unsigned long x, unsigned long y,
+                                   unsigned long acc );
+
+__intrinsic __nounwind unsigned long __SSAT16   (unsigned long pair,
+                                      unsigned int __constrange( 1, 16 ) sat );
+__intrinsic __nounwind unsigned long __USAT16   (unsigned long pair,
+                                      unsigned int __constrange( 0, 15 ) sat );
+
+__intrinsic __nounwind long __SMUAD (unsigned long x, unsigned long y);
+__intrinsic __nounwind long __SMUSD (unsigned long x, unsigned long y);
+__intrinsic __nounwind long __SMUADX(unsigned long x, unsigned long y);
+__intrinsic __nounwind long __SMUSDX(unsigned long x, unsigned long y);
+
+__intrinsic __nounwind long __SMLAD (unsigned long x, unsigned long y, long sum);
+__intrinsic __nounwind long __SMLSD (unsigned long x, unsigned long y, long sum);
+__intrinsic __nounwind long __SMLADX(unsigned long x, unsigned long y, long sum);
+__intrinsic __nounwind long __SMLSDX(unsigned long x, unsigned long y, long sum);
+
+__intrinsic __nounwind long long __SMLALD (unsigned long pair1,
+                                 unsigned long pair2,
+                                 long long acc);
+
+__intrinsic __nounwind long long __SMLALDX(unsigned long pair1,
+                                 unsigned long pair2,
+                                 long long acc);
+
+__intrinsic __nounwind long long __SMLSLD (unsigned long pair1,
+                                 unsigned long pair2,
+                                 long long acc);
+
+__intrinsic __nounwind long long __SMLSLDX(unsigned long pair1,
+                                 unsigned long pair2,
+                                 long long acc);
+
+__intrinsic __nounwind unsigned long __PKHBT(unsigned long x,
+                                  unsigned long y,
+                                  unsigned __constrange(0,31) count);
+__intrinsic __nounwind unsigned long __PKHTB(unsigned long x,
+                                  unsigned long y,
+                                  unsigned __constrange(0,32) count);
+
+__intrinsic __nounwind long __SMLABB(unsigned long x, unsigned long y, long acc);
+__intrinsic __nounwind long __SMLABT(unsigned long x, unsigned long y, long acc);
+__intrinsic __nounwind long __SMLATB(unsigned long x, unsigned long y, long acc);
+__intrinsic __nounwind long __SMLATT(unsigned long x, unsigned long y, long acc);
+
+__intrinsic __nounwind long __SMLAWB(long x, unsigned long y, long acc);
+__intrinsic __nounwind long __SMLAWT(long x, unsigned long y, long acc);
+
+__intrinsic __nounwind long __SMMLA (long x, long y, long acc);
+__intrinsic __nounwind long __SMMLAR(long x, long y, long acc);
+__intrinsic __nounwind long __SMMLS (long x, long y, long acc);
+__intrinsic __nounwind long __SMMLSR(long x, long y, long acc);
+
+__intrinsic __nounwind long __SMMUL (long x, long y);
+__intrinsic __nounwind long __SMMULR(long x, long y);
+
+__intrinsic __nounwind long __SMULBB(unsigned long x, unsigned long y);
+__intrinsic __nounwind long __SMULBT(unsigned long x, unsigned long y);
+__intrinsic __nounwind long __SMULTB(unsigned long x, unsigned long y);
+__intrinsic __nounwind long __SMULTT(unsigned long x, unsigned long y);
+
+__intrinsic __nounwind long __SMULWB(long x, unsigned long y);
+__intrinsic __nounwind long __SMULWT(long x, unsigned long y);
+
+__intrinsic __nounwind long __SXTAB (long x, unsigned long y);
+__intrinsic __nounwind long __SXTAH (long x, unsigned long y);
+__intrinsic __nounwind unsigned long __UXTAB (unsigned long x, unsigned long y);
+__intrinsic __nounwind unsigned long __UXTAH (unsigned long x, unsigned long y);
+
+__intrinsic __nounwind unsigned long long __UMAAL(unsigned long x,
+                                       unsigned long y,
+                                       unsigned long a,
+                                       unsigned long b);
+
+__intrinsic __nounwind long long __SMLALBB(unsigned long x,
+                                 unsigned long y,
+                                 long long acc);
+
+__intrinsic __nounwind long long __SMLALBT(unsigned long x,
+                                 unsigned long y,
+                                 long long acc);
+
+__intrinsic __nounwind long long __SMLALTB(unsigned long x,
+                                 unsigned long y,
+                                 long long acc);
+
+__intrinsic __nounwind long long __SMLALTT(unsigned long x,
+                                 unsigned long y,
+                                 long long acc);
+
+__intrinsic __nounwind unsigned long __UXTB16(unsigned long x);
+__intrinsic __nounwind unsigned long __UXTAB16(unsigned long acc, unsigned long x);
+
+__intrinsic __nounwind unsigned long __SXTB16(unsigned long x);
+__intrinsic __nounwind unsigned long __SXTAB16(unsigned long acc, unsigned long x);
+
+__intrinsic __nounwind unsigned long __SASX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __SSAX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __SHASX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __SHSAX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __QASX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __QSAX(unsigned long, unsigned long) ;
+
+__intrinsic __nounwind unsigned long __UASX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __USAX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __UHASX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __UHSAX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __UQASX(unsigned long, unsigned long) ;
+__intrinsic __nounwind unsigned long __UQSAX(unsigned long, unsigned long) ;
+
+ 
+__intrinsic __nounwind void __DMB(void);
+__intrinsic __nounwind void __DSB(void);
+__intrinsic __nounwind void __ISB(void);
+
+
+#pragma language=restore
+
+
+
+
+#pragma diag_suppress=Pe940
+#pragma diag_suppress=Pe177
+
+
+
+
+
+
+static uint32_t __get_xPSR(void)
+{
+  return __get_PSR();    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+static inline uint32_t __RRX(uint32_t value)
+{
+  uint32_t result;
+  __asm("RRX %0, %1" : "=r"(result) : "r" (value) );
+  return(result);
+}
+
+static inline uint8_t __LDRBT(volatile uint8_t *addr)
+{
+  uint32_t result;
+  __asm("LDRBT %0, [%1]" : "=r" (result) : "r" (addr) : "memory" );
+  return ((uint8_t) result);
+}
+
+static inline uint16_t __LDRHT(volatile uint16_t *addr)
+{
+  uint32_t result;
+  __asm("LDRHT %0, [%1]" : "=r" (result) : "r" (addr) : "memory" );
+  return ((uint16_t) result);
+}
+
+static inline uint32_t __LDRT(volatile uint32_t *addr)
+{
+  uint32_t result;
+  __asm("LDRT %0, [%1]" : "=r" (result) : "r" (addr) : "memory" );
+  return(result);
+}
+
+static inline void __STRBT(uint8_t value, volatile uint8_t *addr)
+{
+  __asm("STRBT %1, [%0]" : : "r" (addr), "r" ((uint32_t)value) : "memory" );
+}
+
+static inline void __STRHT(uint16_t value, volatile uint16_t *addr)
+{
+  __asm("STRHT %1, [%0]" : : "r" (addr), "r" ((uint32_t)value) : "memory" );
+}
+
+static inline void __STRT(uint32_t value, volatile uint32_t *addr)
+{
+  __asm("STRT %1, [%0]" : : "r" (addr), "r" (value) : "memory" );
+}
+
+
+
+static inline uint32_t __ROR(uint32_t op1, uint32_t op2)
+{
+  return (op1 >> op2) | (op1 << ((sizeof(op1)*8)-op2));
+}
+
+#pragma diag_default=Pe940
+#pragma diag_default=Pe177
+
+
+
+
+   
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ #pragma system_include   
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+typedef union
+{
+  struct
+  {
+    uint32_t _reserved0:16;               
+    uint32_t GE:4;                        
+    uint32_t _reserved1:7;                
+    uint32_t Q:1;                         
+    uint32_t V:1;                         
+    uint32_t C:1;                         
+    uint32_t Z:1;                         
+    uint32_t N:1;                         
+  } b;                                    
+  uint32_t w;                             
+} APSR_Type;
+
+ 
+
+
+
+
+
+
+
+
+ 
+typedef union
+{
+  struct
+  {
+    uint32_t ISR:9;                       
+    uint32_t _reserved0:23;               
+  } b;                                    
+  uint32_t w;                             
+} IPSR_Type;
+
+ 
+
+
+
+ 
+typedef union
+{
+  struct
+  {
+    uint32_t ISR:9;                       
+    uint32_t _reserved0:7;                
+    uint32_t GE:4;                        
+    uint32_t _reserved1:4;                
+    uint32_t T:1;                         
+    uint32_t IT:2;                        
+    uint32_t Q:1;                         
+    uint32_t V:1;                         
+    uint32_t C:1;                         
+    uint32_t Z:1;                         
+    uint32_t N:1;                         
+  } b;                                    
+  uint32_t w;                             
+} xPSR_Type;
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+typedef union
+{
+  struct
+  {
+    uint32_t nPRIV:1;                     
+    uint32_t SPSEL:1;                     
+    uint32_t FPCA:1;                      
+    uint32_t _reserved0:29;               
+  } b;                                    
+  uint32_t w;                             
+} CONTROL_Type;
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile uint32_t ISER[8];                  
+       uint32_t RESERVED0[24];
+  volatile uint32_t ICER[8];                  
+       uint32_t RSERVED1[24];
+  volatile uint32_t ISPR[8];                  
+       uint32_t RESERVED2[24];
+  volatile uint32_t ICPR[8];                  
+       uint32_t RESERVED3[24];
+  volatile uint32_t IABR[8];                  
+       uint32_t RESERVED4[56];
+  volatile uint8_t  IP[240];                  
+       uint32_t RESERVED5[644];
+  volatile  uint32_t STIR;                     
+}  NVIC_Type;
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile const  uint32_t CPUID;                    
+  volatile uint32_t ICSR;                     
+  volatile uint32_t VTOR;                     
+  volatile uint32_t AIRCR;                    
+  volatile uint32_t SCR;                      
+  volatile uint32_t CCR;                      
+  volatile uint8_t  SHP[12];                  
+  volatile uint32_t SHCSR;                    
+  volatile uint32_t CFSR;                     
+  volatile uint32_t HFSR;                     
+  volatile uint32_t DFSR;                     
+  volatile uint32_t MMFAR;                    
+  volatile uint32_t BFAR;                     
+  volatile uint32_t AFSR;                     
+  volatile const  uint32_t PFR[2];                   
+  volatile const  uint32_t DFR;                      
+  volatile const  uint32_t ADR;                      
+  volatile const  uint32_t MMFR[4];                  
+  volatile const  uint32_t ISAR[5];                  
+       uint32_t RESERVED0[5];
+  volatile uint32_t CPACR;                    
+} SCB_Type;
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+       uint32_t RESERVED0[1];
+  volatile const  uint32_t ICTR;                     
+  volatile uint32_t ACTLR;                    
+} SCnSCB_Type;
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile uint32_t CTRL;                     
+  volatile uint32_t LOAD;                     
+  volatile uint32_t VAL;                      
+  volatile const  uint32_t CALIB;                    
+} SysTick_Type;
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile  union
+  {
+    volatile  uint8_t    u8;                   
+    volatile  uint16_t   u16;                  
+    volatile  uint32_t   u32;                  
+  }  PORT [32];                           
+       uint32_t RESERVED0[864];
+  volatile uint32_t TER;                      
+       uint32_t RESERVED1[15];
+  volatile uint32_t TPR;                      
+       uint32_t RESERVED2[15];
+  volatile uint32_t TCR;                      
+       uint32_t RESERVED3[29];
+  volatile  uint32_t IWR;                      
+  volatile const  uint32_t IRR;                      
+  volatile uint32_t IMCR;                     
+       uint32_t RESERVED4[43];
+  volatile  uint32_t LAR;                      
+  volatile const  uint32_t LSR;                      
+       uint32_t RESERVED5[6];
+  volatile const  uint32_t PID4;                     
+  volatile const  uint32_t PID5;                     
+  volatile const  uint32_t PID6;                     
+  volatile const  uint32_t PID7;                     
+  volatile const  uint32_t PID0;                     
+  volatile const  uint32_t PID1;                     
+  volatile const  uint32_t PID2;                     
+  volatile const  uint32_t PID3;                     
+  volatile const  uint32_t CID0;                     
+  volatile const  uint32_t CID1;                     
+  volatile const  uint32_t CID2;                     
+  volatile const  uint32_t CID3;                     
+} ITM_Type;
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+   
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile uint32_t CTRL;                     
+  volatile uint32_t CYCCNT;                   
+  volatile uint32_t CPICNT;                   
+  volatile uint32_t EXCCNT;                   
+  volatile uint32_t SLEEPCNT;                 
+  volatile uint32_t LSUCNT;                   
+  volatile uint32_t FOLDCNT;                  
+  volatile const  uint32_t PCSR;                     
+  volatile uint32_t COMP0;                    
+  volatile uint32_t MASK0;                    
+  volatile uint32_t FUNCTION0;                
+       uint32_t RESERVED0[1];
+  volatile uint32_t COMP1;                    
+  volatile uint32_t MASK1;                    
+  volatile uint32_t FUNCTION1;                
+       uint32_t RESERVED1[1];
+  volatile uint32_t COMP2;                    
+  volatile uint32_t MASK2;                    
+  volatile uint32_t FUNCTION2;                
+       uint32_t RESERVED2[1];
+  volatile uint32_t COMP3;                    
+  volatile uint32_t MASK3;                    
+  volatile uint32_t FUNCTION3;                
+} DWT_Type;
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile uint32_t SSPSR;                    
+  volatile uint32_t CSPSR;                    
+       uint32_t RESERVED0[2];
+  volatile uint32_t ACPR;                     
+       uint32_t RESERVED1[55];
+  volatile uint32_t SPPR;                     
+       uint32_t RESERVED2[131];
+  volatile const  uint32_t FFSR;                     
+  volatile uint32_t FFCR;                     
+  volatile const  uint32_t FSCR;                     
+       uint32_t RESERVED3[759];
+  volatile const  uint32_t TRIGGER;                  
+  volatile const  uint32_t FIFO0;                    
+  volatile const  uint32_t ITATBCTR2;                
+       uint32_t RESERVED4[1];
+  volatile const  uint32_t ITATBCTR0;                
+  volatile const  uint32_t FIFO1;                    
+  volatile uint32_t ITCTRL;                   
+       uint32_t RESERVED5[39];
+  volatile uint32_t CLAIMSET;                 
+  volatile uint32_t CLAIMCLR;                 
+       uint32_t RESERVED7[8];
+  volatile const  uint32_t DEVID;                    
+  volatile const  uint32_t DEVTYPE;                  
+} TPI_Type;
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+   
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile const  uint32_t TYPE;                     
+  volatile uint32_t CTRL;                     
+  volatile uint32_t RNR;                      
+  volatile uint32_t RBAR;                     
+  volatile uint32_t RASR;                     
+  volatile uint32_t RBAR_A1;                  
+  volatile uint32_t RASR_A1;                  
+  volatile uint32_t RBAR_A2;                  
+  volatile uint32_t RASR_A2;                  
+  volatile uint32_t RBAR_A3;                  
+  volatile uint32_t RASR_A3;                  
+} MPU_Type;
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+       uint32_t RESERVED0[1];
+  volatile uint32_t FPCCR;                    
+  volatile uint32_t FPCAR;                    
+  volatile uint32_t FPDSCR;                   
+  volatile const  uint32_t MVFR0;                    
+  volatile const  uint32_t MVFR1;                    
+} FPU_Type;
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+ 
+typedef struct
+{
+  volatile uint32_t DHCSR;                    
+  volatile  uint32_t DCRSR;                    
+  volatile uint32_t DCRDR;                    
+  volatile uint32_t DEMCR;                    
+} CoreDebug_Type;
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+static inline void NVIC_SetPriorityGrouping(uint32_t PriorityGroup)
+{
+  uint32_t reg_value;
+  uint32_t PriorityGroupTmp = (PriorityGroup & (uint32_t)0x07UL);              
+
+  reg_value  =  ((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->AIRCR;                                                    
+  reg_value &= ~((uint32_t)((0xFFFFUL << 16) | (7UL << 8)));              
+  reg_value  =  (reg_value                                   |
+                ((uint32_t)0x5FAUL << 16) |
+                (PriorityGroupTmp << 8)                       );               
+  ((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->AIRCR =  reg_value;
+}
+
+
+
+
+
+
+
+ 
+static inline uint32_t NVIC_GetPriorityGrouping(void)
+{
+  return ((uint32_t)((((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->AIRCR & (7UL << 8)) >> 8));
+}
+
+
+
+
+
+
+
+ 
+static inline void NVIC_EnableIRQ(IRQn_Type IRQn)
+{
+  ((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->ISER[(((uint32_t)(int32_t)IRQn) >> 5UL)] = (uint32_t)(1UL << (((uint32_t)(int32_t)IRQn) & 0x1FUL));
+}
+
+
+
+
+
+
+
+ 
+static inline void NVIC_DisableIRQ(IRQn_Type IRQn)
+{
+  ((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->ICER[(((uint32_t)(int32_t)IRQn) >> 5UL)] = (uint32_t)(1UL << (((uint32_t)(int32_t)IRQn) & 0x1FUL));
+}
+
+
+
+
+
+
+
+
+
+
+
+ 
+static inline uint32_t NVIC_GetPendingIRQ(IRQn_Type IRQn)
+{
+  return((uint32_t)(((((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->ISPR[(((uint32_t)(int32_t)IRQn) >> 5UL)] & (1UL << (((uint32_t)(int32_t)IRQn) & 0x1FUL))) != 0UL) ? 1UL : 0UL));
+}
+
+
+
+
+
+
+
+ 
+static inline void NVIC_SetPendingIRQ(IRQn_Type IRQn)
+{
+  ((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->ISPR[(((uint32_t)(int32_t)IRQn) >> 5UL)] = (uint32_t)(1UL << (((uint32_t)(int32_t)IRQn) & 0x1FUL));
+}
+
+
+
+
+
+
+
+ 
+static inline void NVIC_ClearPendingIRQ(IRQn_Type IRQn)
+{
+  ((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->ICPR[(((uint32_t)(int32_t)IRQn) >> 5UL)] = (uint32_t)(1UL << (((uint32_t)(int32_t)IRQn) & 0x1FUL));
+}
+
+
+
+
+
+
+
+
+
+
+ 
+static inline uint32_t NVIC_GetActive(IRQn_Type IRQn)
+{
+  return((uint32_t)(((((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->IABR[(((uint32_t)(int32_t)IRQn) >> 5UL)] & (1UL << (((uint32_t)(int32_t)IRQn) & 0x1FUL))) != 0UL) ? 1UL : 0UL));
+}
+
+
+
+
+
+
+
+
+
+
+ 
+static inline void NVIC_SetPriority(IRQn_Type IRQn, uint32_t priority)
+{
+  if((int32_t)IRQn < 0) {
+    ((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->SHP[(((uint32_t)(int32_t)IRQn) & 0xFUL)-4UL] = (uint8_t)((priority << (8 - 4)) & (uint32_t)0xFFUL);
+  }
+  else {
+    ((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->IP[((uint32_t)(int32_t)IRQn)]               = (uint8_t)((priority << (8 - 4)) & (uint32_t)0xFFUL);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+static inline uint32_t NVIC_GetPriority(IRQn_Type IRQn)
+{
+
+  if((int32_t)IRQn < 0) {
+    return(((uint32_t)((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->SHP[(((uint32_t)(int32_t)IRQn) & 0xFUL)-4UL] >> (8 - 4)));
+  }
+  else {
+    return(((uint32_t)((NVIC_Type *) ((0xE000E000UL) + 0x0100UL) )->IP[((uint32_t)(int32_t)IRQn)]               >> (8 - 4)));
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+static inline uint32_t NVIC_EncodePriority (uint32_t PriorityGroup, uint32_t PreemptPriority, uint32_t SubPriority)
+{
+  uint32_t PriorityGroupTmp = (PriorityGroup & (uint32_t)0x07UL);    
+  uint32_t PreemptPriorityBits;
+  uint32_t SubPriorityBits;
+
+  PreemptPriorityBits = ((7UL - PriorityGroupTmp) > (uint32_t)(4)) ? (uint32_t)(4) : (uint32_t)(7UL - PriorityGroupTmp);
+  SubPriorityBits     = ((PriorityGroupTmp + (uint32_t)(4)) < (uint32_t)7UL) ? (uint32_t)0UL : (uint32_t)((PriorityGroupTmp - 7UL) + (uint32_t)(4));
+
+  return (
+           ((PreemptPriority & (uint32_t)((1UL << (PreemptPriorityBits)) - 1UL)) << SubPriorityBits) |
+           ((SubPriority     & (uint32_t)((1UL << (SubPriorityBits    )) - 1UL)))
+         );
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+static inline void NVIC_DecodePriority (uint32_t Priority, uint32_t PriorityGroup, uint32_t* pPreemptPriority, uint32_t* pSubPriority)
+{
+  uint32_t PriorityGroupTmp = (PriorityGroup & (uint32_t)0x07UL);    
+  uint32_t PreemptPriorityBits;
+  uint32_t SubPriorityBits;
+
+  PreemptPriorityBits = ((7UL - PriorityGroupTmp) > (uint32_t)(4)) ? (uint32_t)(4) : (uint32_t)(7UL - PriorityGroupTmp);
+  SubPriorityBits     = ((PriorityGroupTmp + (uint32_t)(4)) < (uint32_t)7UL) ? (uint32_t)0UL : (uint32_t)((PriorityGroupTmp - 7UL) + (uint32_t)(4));
+
+  *pPreemptPriority = (Priority >> SubPriorityBits) & (uint32_t)((1UL << (PreemptPriorityBits)) - 1UL);
+  *pSubPriority     = (Priority                   ) & (uint32_t)((1UL << (SubPriorityBits    )) - 1UL);
+}
+
+
+
+
+
+ 
+static inline void NVIC_SystemReset(void)
+{
+  __DSB();                                                          
+ 
+  ((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->AIRCR  = (uint32_t)((0x5FAUL << 16)    |
+                           (((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->AIRCR & (7UL << 8)) |
+                            (1UL << 2)    );          
+  __DSB();                                                           
+  while(1) { __no_operation(); }                                              
+}
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+static inline uint32_t SysTick_Config(uint32_t ticks)
+{
+  if ((ticks - 1UL) > (0xFFFFFFUL )) { return (1UL); }     
+
+  ((SysTick_Type *) ((0xE000E000UL) + 0x0010UL) )->LOAD  = (uint32_t)(ticks - 1UL);                          
+  NVIC_SetPriority (SysTick_IRQn, (1UL << 4) - 1UL);  
+  ((SysTick_Type *) ((0xE000E000UL) + 0x0010UL) )->VAL   = 0UL;                                              
+  ((SysTick_Type *) ((0xE000E000UL) + 0x0010UL) )->CTRL  = (1UL << 2) |
+                   (1UL << 1)   |
+                   (1UL );                          
+  return (0UL);                                                      
+}
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+extern volatile int32_t ITM_RxBuffer;                     
+
+
+
+
+
+
+
+
+
+
+
+ 
+static inline uint32_t ITM_SendChar (uint32_t ch)
+{
+  if (((((ITM_Type *) (0xE0000000UL) )->TCR & (1UL )) != 0UL) &&       
+      ((((ITM_Type *) (0xE0000000UL) )->TER & 1UL               ) != 0UL)   )      
+  {
+    while (((ITM_Type *) (0xE0000000UL) )->PORT[0].u32 == 0UL) { __no_operation(); }
+    ((ITM_Type *) (0xE0000000UL) )->PORT[0].u8 = (uint8_t)ch;
+  }
+  return (ch);
+}
+
+
+
+
+
+
+
+
+ 
+static inline int32_t ITM_ReceiveChar (void) {
+  int32_t ch = -1;                            
+
+  if (ITM_RxBuffer != 0x5AA55AA5) {
+    ch = ITM_RxBuffer;
+    ITM_RxBuffer = 0x5AA55AA5;        
+  }
+
+  return (ch);
+}
+
+
+
+
+
+
+
+
+ 
+static inline int32_t ITM_CheckChar (void) {
+
+  if (ITM_RxBuffer == 0x5AA55AA5) {
+    return (0);                                  
+  } else {
+    return (1);                                  
+  }
+}
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+   
+  
+
+
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+extern uint32_t SystemCoreClock;           
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+  
+extern void SystemInit(void);
+extern void SystemCoreClockUpdate(void);
+
+
+ 
+
+
+
+
+
+ 
+  
+
+
+   
+ 
+ 
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ #pragma system_include   
+
+
+
+ 
+ 
+
+  #pragma system_include
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+ 
+
+
+  #pragma system_include
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+                 
+typedef _Sizet size_t;
+
+typedef unsigned int __data_size_t;
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  #pragma system_include
+
+
+  
+  
+
+  
+
+
+
+
+
+ 
+
+
+  
+
+
+
+
+ 
+
+
+
+
+  
+
+
+ 
+
+  #pragma inline=forced_no_body
+  __intrinsic __nounwind void * memcpy(void * _D, const void * _S, size_t _N)
+  {
+    __aeabi_memcpy(_D, _S, _N);
+    return _D;
+  }
+
+  #pragma inline=forced_no_body
+  __intrinsic __nounwind void * memmove(void * _D, const void * _S, size_t _N)
+  {
+    __aeabi_memmove(_D, _S, _N);
+    return _D;
+  }
+
+  #pragma inline=forced_no_body
+  __intrinsic __nounwind void * memset(void * _D, int _C, size_t _N)
+  {
+    __aeabi_memset(_D, _N, _C);
+    return _D;
+  }
+
+  
+  
+
+
+
+
+                 
+
+                 
+
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)")   __intrinsic __nounwind int        memcmp(const void *, const void *,
+                                                size_t);
+_Pragma("function_effects = no_state, no_errno, no_read(1), no_write(2), returns 1") __intrinsic __nounwind void *     memcpy(void *, 
+                                                const void *, size_t);
+_Pragma("function_effects = no_state, no_errno, no_read(1), no_write(2), returns 1") __intrinsic __nounwind void *     memmove(void *, const void *, size_t);
+_Pragma("function_effects = no_state, no_errno, no_read(1), returns 1")    __intrinsic __nounwind void *     memset(void *, int, size_t);
+_Pragma("function_effects = no_state, no_errno, no_write(2), returns 1")    __intrinsic __nounwind char *     strcat(char *, 
+                                                const char *);
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)")   __intrinsic __nounwind int        strcmp(const char *, const char *);
+_Pragma("function_effects = no_write(1,2)")     __intrinsic __nounwind int        strcoll(const char *, const char *);
+_Pragma("function_effects = no_state, no_errno, no_read(1), no_write(2), returns 1") __intrinsic __nounwind char *     strcpy(char *, 
+                                                const char *);
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)")   __intrinsic __nounwind size_t     strcspn(const char *, const char *);
+                 __intrinsic __nounwind char *     strerror(int);
+_Pragma("function_effects = no_state, no_errno, no_write(1)")      __intrinsic __nounwind size_t     strlen(const char *);
+_Pragma("function_effects = no_state, no_errno, no_write(2), returns 1")    __intrinsic __nounwind char *     strncat(char *, 
+                                                 const char *, size_t);
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)")   __intrinsic __nounwind int        strncmp(const char *, const char *, 
+                                                 size_t);
+_Pragma("function_effects = no_state, no_errno, no_read(1), no_write(2), returns 1") __intrinsic __nounwind char *     strncpy(char *, 
+                                                 const char *, size_t);
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)")   __intrinsic __nounwind size_t     strspn(const char *, const char *);
+_Pragma("function_effects = no_write(2)")        __intrinsic __nounwind char *     strtok(char *, 
+                                                const char *);
+_Pragma("function_effects = no_write(2)")        __intrinsic __nounwind size_t     strxfrm(char *, 
+                                                 const char *, size_t);
+
+  _Pragma("function_effects = no_write(1)")      __intrinsic __nounwind char *   strdup(const char *);
+  _Pragma("function_effects = no_write(1,2)")   __intrinsic __nounwind int      strcasecmp(const char *, const char *);
+  _Pragma("function_effects = no_write(1,2)")   __intrinsic __nounwind int      strncasecmp(const char *, const char *, 
+                                                   size_t);
+  _Pragma("function_effects = no_state, no_errno, no_write(2)")    __intrinsic __nounwind char *   strtok_r(char *, const char *, char **);
+  _Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind size_t   strnlen(char const *, size_t);
+
+
+
+  _Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind void *memchr(const void *_S, int _C, size_t _N);
+  _Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind char *strchr(const char *_S, int _C);
+  _Pragma("function_effects = no_state, no_errno, no_write(1,2)") __intrinsic __nounwind char *strpbrk(const char *_S, const char *_P);
+  _Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind char *strrchr(const char *_S, int _C);
+  _Pragma("function_effects = no_state, no_errno, no_write(1,2)") __intrinsic __nounwind char *strstr(const char *_S, const char *_P);
+
+
+                 
+
+                 
+
+_Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind void *__iar_Memchr(const void *, int, size_t);
+_Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind char *__iar_Strchr(const char *, int);
+               __intrinsic __nounwind char *__iar_Strerror(int, char *);
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)") __intrinsic __nounwind char *__iar_Strpbrk(const char *, const char *);
+_Pragma("function_effects = no_state, no_errno, no_write(1)")    __intrinsic __nounwind char *__iar_Strrchr(const char *, int);
+_Pragma("function_effects = no_state, no_errno, no_write(1,2)") __intrinsic __nounwind char *__iar_Strstr(const char *, const char *);
+
+
+                 
+                 
+    #pragma inline
+    void *memchr(const void *_S, int _C, size_t _N)
+    {
+      return (__iar_Memchr(_S, _C, _N));
+    }
+
+    #pragma inline
+    char *strchr(const char *_S, int _C)
+    {
+      return (__iar_Strchr(_S, _C));
+    }
+
+    #pragma inline
+    char *strpbrk(const char *_S, const char *_P)
+    {
+      return (__iar_Strpbrk(_S, _P));
+    }
+
+    #pragma inline
+    char *strrchr(const char *_S, int _C)
+    {
+      return (__iar_Strrchr(_S, _C));
+    }
+
+    #pragma inline
+    char *strstr(const char *_S, const char *_P)
+    {
+      return (__iar_Strstr(_S, _P));
+    }
+
+  #pragma inline
+  char *strerror(int _Err)
+  {
+    return (__iar_Strerror(_Err, 0));
+  }
+
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+
+  #pragma system_include
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+ 
+
+  #pragma system_include
+
+
+
+ 
+ 
+
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+                 
+
+
+
+_Pragma("function_effects = no_state, no_errno") __intrinsic __nounwind short        __iar_Dtest(double);
+_Pragma("function_effects = no_state, no_errno") __intrinsic __nounwind int          __iar_Dsign(double);
+
+  _Pragma("function_effects = no_state, no_errno") __intrinsic __nounwind short        __iar_FDtest(float);
+  _Pragma("function_effects = no_state, no_errno") __intrinsic __nounwind int          __iar_FDsign(float);
+
+
+
+
+                 
+typedef union
+{        
+  unsigned short _Word[8 / 2];
+  float _Float;
+  double _Double;
+  long double _Long_double;
+} _Dconst;
+
+                 
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Cosh(double, double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Erfc(double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind short        __iar_Exp(double *, double, long);
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Log(double, int);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_Log_small(double, int);
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Logpoly(double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind unsigned int __iar_Quad(double *);
+_Pragma("function_effects = no_state") __intrinsic __nounwind unsigned int __iar_QuadXp(double *);
+_Pragma("function_effects = no_state") __intrinsic __nounwind unsigned int __iar_Quadph(double *, double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Rint(double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Sin(double, unsigned int);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_Sin_small(double, unsigned int);
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Sinh(double, double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind double       __iar_Tgamma(double *, short *pex);
+
+                 
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FCosh(float, float);
+  _Pragma("function_effects = no_state, no_errno") __intrinsic __nounwind short        __iar_FDtest(float);
+  _Pragma("function_effects = no_state, no_errno") __intrinsic __nounwind int          __iar_FDsign(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FErfc(float);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind short        __iar_FExp(float *, float, long);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FLog(float, int);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_Log_smallf(float, int);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FLogpoly(float);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind unsigned int __iar_FQuad(float *);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind unsigned int __iar_FQuadXp(float *);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind unsigned int __iar_FQuadph(float *, float);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FRint(float);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FSin(float, unsigned int);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_Sin_smallf(float, unsigned int);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FSinh(float, float);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind float        __iar_FTgamma(float *, short *pex);
+
+                 
+
+
+ extern float const __aeabi_HUGE_VALF;
+ extern float const __aeabi_INFINITY;
+ extern float const __aeabi_NAN;
+ extern double const __aeabi_HUGE_VAL;
+ extern long double const __aeabi_HUGE_VALL;
+
+                 
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (atan2l)(long double, long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (cosl)(long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (expl)(long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (ldexpl)(long double, int);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (logl)(long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (powl)(long double, long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (sinl)(long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (sqrtl)(long double);
+_Pragma("function_effects = no_state") __intrinsic __nounwind long double (tanl)(long double);
+                 
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (atan2f)(float, float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (cosf)(float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (expf)(float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (ldexpf)(float, int);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (logf)(float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (powf)(float, float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (sinf)(float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (sqrtf)(float);
+_Pragma("function_effects = no_state") __intrinsic __nounwind float (tanf)(float);
+
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+
+  #pragma system_include
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+  typedef float float_t;
+  typedef double double_t;
+
+
+
+                 
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double acos(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double asin(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double atan(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double atan2(double, double);
+_Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double ceil(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double exp(double);
+_Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double fabs(double);
+_Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double floor(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double fmod(double, double);
+_Pragma("function_effects = no_state, no_errno, no_read(2)") __intrinsic __nounwind double frexp(double, int *);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double ldexp(double, int);
+_Pragma("function_effects = no_state, no_errno, no_read(2)") __intrinsic __nounwind double modf(double, double *);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double pow(double, double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double sqrt(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double tan(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double tanh(double);
+
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double cos(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double cosh(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double log(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double log10(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double sin(double);
+_Pragma("function_effects = no_state")    __intrinsic __nounwind double sinh(double);
+
+
+                 
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double acosh(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double asinh(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double atanh(double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double cbrt(double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double copysign(double, double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind double erf(double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind double erfc(double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind double expm1(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double exp2(double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double fdim(double, double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind double fma(double, double, double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double fmax(double, double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double fmin(double, double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double hypot(double, double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind int    ilogb(double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind double lgamma(double);
+    #pragma language=save
+    #pragma language=extended
+    _Pragma("function_effects = no_state") __intrinsic __nounwind _Longlong llrint(double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind _Longlong llround(double);
+    #pragma language=restore
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double log1p(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double log2(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double logb(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long   lrint(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long   lround(double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double nan(const char *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double nearbyint(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double nextafter(double, double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double nexttoward(double, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double remainder(double, double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double remquo(double, double, int *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double rint(double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double round(double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double scalbn(double, int);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind double scalbln(double, long);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind double tgamma(double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind double trunc(double);
+
+                 
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float acosf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float asinf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float atanf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float atan2f(float, float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float ceilf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float expf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float fabsf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float floorf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float fmodf(float, float);
+  _Pragma("function_effects = no_state, no_errno, no_read(2)") __intrinsic __nounwind float frexpf(float, int *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float ldexpf(float, int);
+  _Pragma("function_effects = no_state, no_errno, no_read(2)") __intrinsic __nounwind float modff(float, float *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float powf(float, float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float sqrtf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float tanf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float tanhf(float);
+
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float acoshf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float asinhf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float atanhf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float cbrtf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float copysignf(float, float);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind float erff(float);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind float erfcf(float);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind float expm1f(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float exp2f(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float fdimf(float, float);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind float fmaf(float, float, float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float fmaxf(float, float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float fminf(float, float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float hypotf(float, float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind int   ilogbf(float);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind float lgammaf(float);
+    #pragma language=save
+    #pragma language=extended
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind _Longlong llrintf(float);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind _Longlong llroundf(float);
+    #pragma language=restore
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float log1pf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float log2f(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float logbf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long  lrintf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long  lroundf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float nanf(const char *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float nearbyintf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float nextafterf(float, float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float nexttowardf(float, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float remainderf(float, float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float remquof(float, float, int *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float rintf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float roundf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float scalbnf(float, int);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float scalblnf(float, long);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind float tgammaf(float);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind float truncf(float);
+
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float cosf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float coshf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float logf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float log10f(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float sinf(float);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind float sinhf(float);
+
+                 
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double acosl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double asinl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double atanl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double atan2l(long double, long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double ceill(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double expl(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double fabsl(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double floorl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double fmodl(long double, long double);
+  _Pragma("function_effects = no_state, no_errno, no_read(2)") __intrinsic __nounwind long double frexpl(long double, int *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double ldexpl(long double, int);
+  _Pragma("function_effects = no_state, no_errno, no_read(2)") __intrinsic __nounwind long double modfl(long double, long double *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double powl(long double, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double sqrtl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double tanl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double tanhl(long double);
+
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double acoshl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double asinhl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double atanhl(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double cbrtl(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double copysignl(long double, long double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind long double erfl(long double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind long double erfcl(long double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind long double expm1l(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double exp2l(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double fdiml(long double, long double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind long double fmal(long double, long double, 
+                                              long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double fmaxl(long double, long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double fminl(long double, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double hypotl(long double, long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind int         ilogbl(long double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind long double lgammal(long double);
+    #pragma language=save
+    #pragma language=extended
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind _Longlong llrintl(long double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind _Longlong llroundl(long double);
+    #pragma language=restore
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double log1pl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double log2l(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double logbl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long        lrintl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long lroundl(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double nanl(const char *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double nearbyintl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double nextafterl(long double, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double nexttowardl(long double, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double remainderl(long double, long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double remquol(long double, long double, int *);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double rintl(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double roundl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double scalbnl(long double, int);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double scalblnl(long double, long);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind long double tgammal(long double);
+  _Pragma("function_effects = no_state, no_errno")    __intrinsic __nounwind long double truncl(long double);
+
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double cosl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double coshl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double logl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double log10l(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double sinl(long double);
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind long double sinhl(long double);
+
+                   
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_tan_accurate(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_cos_accurate(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_sin_accurate(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_pow_accurate(double, double);
+
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_Sin_accurate(double, unsigned int);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_Pow_accurate(double, double, short *pex);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_tan_accuratef(float);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_cos_accuratef(float);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_sin_accuratef(float);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_pow_accuratef(float, float);
+
+      _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_Sin_accuratef(float, unsigned int);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_Pow_accuratef(float, float, short *pex);
+
+      _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_tan_accuratel(long double);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_cos_accuratel(long double);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_sin_accuratel(long double);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_pow_accuratel(long double, 
+                                                            long double);
+
+      _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_Sin_accuratel(long double, 
+                                                            unsigned int);
+      _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_Pow_accuratel(long double, 
+                                                            long double,
+                                                            short *pex);
+
+                   
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_cos_small(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_exp_small(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_log_small(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_log2_small(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_log10_small(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_pow_small(double, double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_sin_small(double);
+  _Pragma("function_effects = no_state") __intrinsic __nounwind double __iar_tan_small(double);
+  
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_cos_smallf(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_exp_smallf(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_log_smallf(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_log2_smallf(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_log10_smallf(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_pow_smallf(float, float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_sin_smallf(float);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind float __iar_tan_smallf(float);
+
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_cos_smalll(long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_exp_smalll(long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_log_smalll(long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_log2_smalll(long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_log10_smalll(long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_pow_smalll(long double, long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_sin_smalll(long double);
+    _Pragma("function_effects = no_state") __intrinsic __nounwind long double __iar_tan_smalll(long double);
+
+
+
+
+
+
+
+
+
+
+                 
+
+ 
+
+  #pragma inline=no_body
+  double cos(double _X)
+  {        
+    return __iar_Sin(_X, 1);
+  }
+
+  #pragma inline=no_body
+  double cosh(double _X)
+  {        
+    return __iar_Cosh(_X, 1);
+  }
+
+  #pragma inline=no_body
+  double log(double _X)
+  {        
+    return __iar_Log(_X, 0);
+  }
+
+  #pragma inline=no_body
+  double log10(double _X)
+  {        
+    return __iar_Log(_X, 1);
+  }
+
+  #pragma inline=no_body
+  double sin(double _X)
+  {        
+    return __iar_Sin(_X, 0);
+  }
+
+  #pragma inline=no_body
+  double sinh(double _X)
+  {        
+    return __iar_Sinh(_X, 1);
+  }
+
+
+                 
+    #pragma inline=no_body
+    double log2(double _Left)
+    {    
+      return (__iar_Log(_Left, -1));
+    }
+
+    #pragma inline=no_body
+    double nan(const char *s)
+    {    
+      return (0.Nan);
+    }
+
+    #pragma inline=no_body
+    double nextafter(double x, double y)
+    {    
+      return (nexttoward(x, (long double)y));
+    }
+
+    #pragma inline=no_body
+    double remainder(double x, double y)
+    {    
+      return (remquo(x, y, 0));
+    }
+
+
+                 
+    #pragma inline=no_body
+    float cosf(float _X)
+    {        
+      return (__iar_FSin(_X, 1));
+    }
+
+    #pragma inline=no_body
+    float coshf(float _X)
+    {        
+      return (__iar_FCosh(_X,  1.0F));
+    }
+
+    #pragma inline=no_body
+    float logf(float _X)
+    {        
+      return (__iar_FLog(_X, 0));
+    }
+
+    #pragma inline=no_body 
+    float log2f(float _Left)
+    {        
+      return (__iar_FLog(_Left, -1));
+    }
+
+    #pragma inline=no_body
+    float log10f(float _X)
+    {        
+      return (__iar_FLog(_X, 1));
+    }
+
+    #pragma inline=no_body
+    float nanf(const char *s)
+    {    
+      return (0.Nan);
+    }
+
+    #pragma inline=no_body
+    float nextafterf(float x, float y)
+    {    
+      return (nexttowardf(x, (long double)y));
+    }
+
+    #pragma inline=no_body
+    float remainderf(float x, float y)
+    {    
+      return (remquof(x, y, 0));
+    }
+
+    #pragma inline=no_body
+    float sinf(float _X)
+    {        
+      return (__iar_FSin(_X, 0));
+    }
+
+    #pragma inline=no_body
+    float sinhf(float _X)
+    {        
+      return (__iar_FSinh(_X,  1.0F));
+    }
+
+                 
+    #pragma inline=no_body
+    long double cosl(long double _X)
+    {        
+      return (__iar_Sin(_X, 1));
+    }
+
+    #pragma inline=no_body
+    long double coshl(long double _X)
+    {        
+      return (__iar_Cosh(_X, (double) 1.0L));
+    }
+
+    #pragma inline=no_body
+    long double logl(long double _X)
+    {        
+      return (__iar_Log(_X, 0));
+    }
+
+    #pragma inline=no_body 
+    long double log2l(long double _Left)
+    {        
+      return (__iar_Log(_Left, -1));
+    }
+
+    #pragma inline=no_body
+    long double log10l(long double _X)
+    {        
+      return (__iar_Log(_X, 1));
+    }
+
+    #pragma inline=no_body
+    long double nanl(const char *s)
+    {    
+      return (0.Nan);
+    }
+
+    #pragma inline=no_body
+    long double nextafterl(long double x, long double y)
+    {    
+      return (nexttowardl(x, y));
+    }
+
+    #pragma inline=no_body
+    long double remainderl(long double x, long double y)
+    {    
+      return (remquol(x, y, 0));
+    }
+
+    #pragma inline=no_body
+    long double sinl(long double _X)
+    {        
+      return (__iar_Sin(_X, 0));
+    }
+
+    #pragma inline=no_body
+    long double sinhl(long double _X)
+    {        
+      return (__iar_Sinh(_X, (double) 1.0L));
+    }
+
+
+
+   
+
+
+
+
+
+
+   
+  
+  
+  _Pragma("function_effects = no_state")    __intrinsic __nounwind int __iar_Dcomp(double, double);
+    _Pragma("function_effects = no_state")    __intrinsic __nounwind int __iar_FDcomp(float, float);
+  
+  
+  
+      
+
+
+    
+
+  #pragma inline=no_body
+  int __iar_Dcomp(double x, double y)
+  {
+    if ((__c99_generic(x,,, __iar_Dtest, __iar_FDtest, __iar_Dtest,,,)(x) == 2) || (__c99_generic(y,,, __iar_Dtest, __iar_FDtest, __iar_Dtest,,,)(y) == 2))
+    {
+      return 0;
+    }
+    if (x > y)
+    {
+      return 4;
+    }
+    if (x < y)
+    {
+      return 1;
+    }
+    if (x == y)
+    {
+      return 2;
+    }
+    return 0;
+  }
+
+    #pragma inline=no_body
+    int __iar_FDcomp(float x, float y)
+    {
+      if ((__c99_generic(x,,, __iar_Dtest, __iar_FDtest, __iar_Dtest,,,)(x) == 2) || (__c99_generic(y,,, __iar_Dtest, __iar_FDtest, __iar_Dtest,,,)(y) == 2))
+      {
+        return 0;
+      }
+      if (x > y)
+      {
+        return 4;
+      }
+      if (x < y)
+      {
+        return 1;
+      }
+      if (x == y)
+      {
+        return 2;
+      }
+      return 0;
+    }
+
+
+
+
+                 
+
+
+
+
+
+
+
+ 
+
+
+  
+
+ 
+
+
+  
+
+ 
+
+
+  
+
+ 
+   
+   
+
+  
+
+ 
+
+  
+
+ 
+
+  typedef enum
+  {
+    ARM_MATH_SUCCESS = 0,                 
+    ARM_MATH_ARGUMENT_ERROR = -1,         
+    ARM_MATH_LENGTH_ERROR = -2,           
+    ARM_MATH_SIZE_MISMATCH = -3,          
+    ARM_MATH_NANINF = -4,                 
+    ARM_MATH_SINGULAR = -5,               
+    ARM_MATH_TEST_FAILURE = -6            
+  } arm_status;
+
+  
+
+ 
+  typedef int8_t q7_t;
+
+  
+
+ 
+  typedef int16_t q15_t;
+
+  
+
+ 
+  typedef int32_t q31_t;
+
+  
+
+ 
+  typedef int64_t q63_t;
+
+  
+
+ 
+  typedef float float32_t;
+
+  
+
+ 
+  typedef double float64_t;
+
+  
+
+ 
+
+
+
+
+
+
+   
+
+ 
+
+
+
+  
+
+ 
+  static inline q31_t clip_q63_to_q31(
+  q63_t x)
+  {
+    return ((q31_t) (x >> 32) != ((q31_t) x >> 31)) ?
+      ((0x7FFFFFFF ^ ((q31_t) (x >> 63)))) : (q31_t) x;
+  }
+
+  
+
+ 
+  static inline q15_t clip_q63_to_q15(
+  q63_t x)
+  {
+    return ((q31_t) (x >> 32) != ((q31_t) x >> 31)) ?
+      ((0x7FFF ^ ((q15_t) (x >> 63)))) : (q15_t) (x >> 15);
+  }
+
+  
+
+ 
+  static inline q7_t clip_q31_to_q7(
+  q31_t x)
+  {
+    return ((q31_t) (x >> 24) != ((q31_t) x >> 23)) ?
+      ((0x7F ^ ((q7_t) (x >> 31)))) : (q7_t) x;
+  }
+
+  
+
+ 
+  static inline q15_t clip_q31_to_q15(
+  q31_t x)
+  {
+    return ((q31_t) (x >> 16) != ((q31_t) x >> 15)) ?
+      ((0x7FFF ^ ((q15_t) (x >> 31)))) : (q15_t) x;
+  }
+
+  
+
+ 
+
+  static inline q63_t mult32x64(
+  q63_t x,
+  q31_t y)
+  {
+    return ((((q63_t) (x & 0x00000000FFFFFFFF) * y) >> 32) +
+            (((q63_t) (x >> 32) * y)));
+  }
+
+
+
+
+
+
+
+
+  
+
+ 
+
+  static inline uint32_t arm_recip_q31(
+  q31_t in,
+  q31_t * dst,
+  q31_t * pRecipTable)
+  {
+
+    uint32_t out, tempVal;
+    uint32_t index, i;
+    uint32_t signBits;
+
+    if(in > 0)
+    {
+      signBits = __CLZ(in) - 1;
+    }
+    else
+    {
+      signBits = __CLZ(-in) - 1;
+    }
+
+     
+    in = in << signBits;
+
+     
+    index = (uint32_t) (in >> 24u);
+    index = (index & 0x0000003F);
+
+     
+    out = pRecipTable[index];
+
+     
+     
+    for (i = 0u; i < 2u; i++)
+    {
+      tempVal = (q31_t) (((q63_t) in * out) >> 31u);
+      tempVal = 0x7FFFFFFF - tempVal;
+       
+      
+      out = (q31_t) clip_q63_to_q31(((q63_t) out * tempVal) >> 30u);
+    }
+
+     
+    *dst = out;
+
+     
+    return (signBits + 1u);
+
+  }
+
+  
+
+ 
+  static inline uint32_t arm_recip_q15(
+  q15_t in,
+  q15_t * dst,
+  q15_t * pRecipTable)
+  {
+
+    uint32_t out = 0, tempVal = 0;
+    uint32_t index = 0, i = 0;
+    uint32_t signBits = 0;
+
+    if(in > 0)
+    {
+      signBits = __CLZ(in) - 17;
+    }
+    else
+    {
+      signBits = __CLZ(-in) - 17;
+    }
+
+     
+    in = in << signBits;
+
+     
+    index = in >> 8;
+    index = (index & 0x0000003F);
+
+     
+    out = pRecipTable[index];
+
+     
+     
+    for (i = 0; i < 2; i++)
+    {
+      tempVal = (q15_t) (((q31_t) in * out) >> 15);
+      tempVal = 0x7FFF - tempVal;
+       
+      out = (q15_t) (((q31_t) out * tempVal) >> 14);
+    }
+
+     
+    *dst = out;
+
+     
+    return (signBits + 1);
+
+  }
+
+
+  
+
+ 
+
+
+
+  
+
+ 
+
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numTaps;         
+    q7_t *pState;             
+    q7_t *pCoeffs;            
+  } arm_fir_instance_q7;
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numTaps;          
+    q15_t *pState;             
+    q15_t *pCoeffs;            
+  } arm_fir_instance_q15;
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numTaps;          
+    q31_t *pState;             
+    q31_t *pCoeffs;            
+  } arm_fir_instance_q31;
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numTaps;      
+    float32_t *pState;     
+    float32_t *pCoeffs;    
+  } arm_fir_instance_f32;
+
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_q7(
+  const arm_fir_instance_q7 * S,
+  q7_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+ 
+  void arm_fir_init_q7(
+  arm_fir_instance_q7 * S,
+  uint16_t numTaps,
+  q7_t * pCoeffs,
+  q7_t * pState,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_q15(
+  const arm_fir_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_fast_q15(
+  const arm_fir_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_init_q15(
+  arm_fir_instance_q15 * S,
+  uint16_t numTaps,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_q31(
+  const arm_fir_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_fast_q31(
+  const arm_fir_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+  void arm_fir_init_q31(
+  arm_fir_instance_q31 * S,
+  uint16_t numTaps,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_f32(
+  const arm_fir_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+  void arm_fir_init_f32(
+  arm_fir_instance_f32 * S,
+  uint16_t numTaps,
+  float32_t * pCoeffs,
+  float32_t * pState,
+  uint32_t blockSize);
+
+
+  
+
+ 
+  typedef struct
+  {
+    int8_t numStages;          
+    q15_t *pState;             
+    q15_t *pCoeffs;            
+    int8_t postShift;          
+
+  } arm_biquad_casd_df1_inst_q15;
+
+
+  
+
+ 
+  typedef struct
+  {
+    uint32_t numStages;       
+    q31_t *pState;            
+    q31_t *pCoeffs;           
+    uint8_t postShift;        
+
+  } arm_biquad_casd_df1_inst_q31;
+
+  
+
+ 
+  typedef struct
+  {
+    uint32_t numStages;          
+    float32_t *pState;           
+    float32_t *pCoeffs;          
+
+
+  } arm_biquad_casd_df1_inst_f32;
+
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_q15(
+  const arm_biquad_casd_df1_inst_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_init_q15(
+  arm_biquad_casd_df1_inst_q15 * S,
+  uint8_t numStages,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  int8_t postShift);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_fast_q15(
+  const arm_biquad_casd_df1_inst_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_q31(
+  const arm_biquad_casd_df1_inst_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_fast_q31(
+  const arm_biquad_casd_df1_inst_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_init_q31(
+  arm_biquad_casd_df1_inst_q31 * S,
+  uint8_t numStages,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  int8_t postShift);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_f32(
+  const arm_biquad_casd_df1_inst_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df1_init_f32(
+  arm_biquad_casd_df1_inst_f32 * S,
+  uint8_t numStages,
+  float32_t * pCoeffs,
+  float32_t * pState);
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;      
+    uint16_t numCols;      
+    float32_t *pData;      
+  } arm_matrix_instance_f32;
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;      
+    uint16_t numCols;      
+    float64_t *pData;      
+  } arm_matrix_instance_f64;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;      
+    uint16_t numCols;      
+    q15_t *pData;          
+
+  } arm_matrix_instance_q15;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;      
+    uint16_t numCols;      
+    q31_t *pData;          
+
+  } arm_matrix_instance_q31;
+
+
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_add_f32(
+  const arm_matrix_instance_f32 * pSrcA,
+  const arm_matrix_instance_f32 * pSrcB,
+  arm_matrix_instance_f32 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_add_q15(
+  const arm_matrix_instance_q15 * pSrcA,
+  const arm_matrix_instance_q15 * pSrcB,
+  arm_matrix_instance_q15 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_add_q31(
+  const arm_matrix_instance_q31 * pSrcA,
+  const arm_matrix_instance_q31 * pSrcB,
+  arm_matrix_instance_q31 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_cmplx_mult_f32(
+  const arm_matrix_instance_f32 * pSrcA,
+  const arm_matrix_instance_f32 * pSrcB,
+  arm_matrix_instance_f32 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_cmplx_mult_q15(
+  const arm_matrix_instance_q15 * pSrcA,
+  const arm_matrix_instance_q15 * pSrcB,
+  arm_matrix_instance_q15 * pDst,
+  q15_t * pScratch);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_cmplx_mult_q31(
+  const arm_matrix_instance_q31 * pSrcA,
+  const arm_matrix_instance_q31 * pSrcB,
+  arm_matrix_instance_q31 * pDst);
+
+
+  
+
+
+
+
+
+ 
+
+  arm_status arm_mat_trans_f32(
+  const arm_matrix_instance_f32 * pSrc,
+  arm_matrix_instance_f32 * pDst);
+
+
+  
+
+
+
+
+
+ 
+
+  arm_status arm_mat_trans_q15(
+  const arm_matrix_instance_q15 * pSrc,
+  arm_matrix_instance_q15 * pDst);
+
+  
+
+
+
+
+
+ 
+
+  arm_status arm_mat_trans_q31(
+  const arm_matrix_instance_q31 * pSrc,
+  arm_matrix_instance_q31 * pDst);
+
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_mult_f32(
+  const arm_matrix_instance_f32 * pSrcA,
+  const arm_matrix_instance_f32 * pSrcB,
+  arm_matrix_instance_f32 * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_mult_q15(
+  const arm_matrix_instance_q15 * pSrcA,
+  const arm_matrix_instance_q15 * pSrcB,
+  arm_matrix_instance_q15 * pDst,
+  q15_t * pState);
+
+  
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_mult_fast_q15(
+  const arm_matrix_instance_q15 * pSrcA,
+  const arm_matrix_instance_q15 * pSrcB,
+  arm_matrix_instance_q15 * pDst,
+  q15_t * pState);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_mult_q31(
+  const arm_matrix_instance_q31 * pSrcA,
+  const arm_matrix_instance_q31 * pSrcB,
+  arm_matrix_instance_q31 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_mult_fast_q31(
+  const arm_matrix_instance_q31 * pSrcA,
+  const arm_matrix_instance_q31 * pSrcB,
+  arm_matrix_instance_q31 * pDst);
+
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_sub_f32(
+  const arm_matrix_instance_f32 * pSrcA,
+  const arm_matrix_instance_f32 * pSrcB,
+  arm_matrix_instance_f32 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_sub_q15(
+  const arm_matrix_instance_q15 * pSrcA,
+  const arm_matrix_instance_q15 * pSrcB,
+  arm_matrix_instance_q15 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_sub_q31(
+  const arm_matrix_instance_q31 * pSrcA,
+  const arm_matrix_instance_q31 * pSrcB,
+  arm_matrix_instance_q31 * pDst);
+
+  
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_scale_f32(
+  const arm_matrix_instance_f32 * pSrc,
+  float32_t scale,
+  arm_matrix_instance_f32 * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_scale_q15(
+  const arm_matrix_instance_q15 * pSrc,
+  q15_t scaleFract,
+  int32_t shift,
+  arm_matrix_instance_q15 * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_mat_scale_q31(
+  const arm_matrix_instance_q31 * pSrc,
+  q31_t scaleFract,
+  int32_t shift,
+  arm_matrix_instance_q31 * pDst);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mat_init_q31(
+  arm_matrix_instance_q31 * S,
+  uint16_t nRows,
+  uint16_t nColumns,
+  q31_t * pData);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mat_init_q15(
+  arm_matrix_instance_q15 * S,
+  uint16_t nRows,
+  uint16_t nColumns,
+  q15_t * pData);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mat_init_f32(
+  arm_matrix_instance_f32 * S,
+  uint16_t nRows,
+  uint16_t nColumns,
+  float32_t * pData);
+
+
+
+  
+
+ 
+  typedef struct
+  {
+    q15_t A0;     
+    q31_t A1;            
+    q15_t state[3];        
+    q15_t Kp;            
+    q15_t Ki;            
+    q15_t Kd;            
+  } arm_pid_instance_q15;
+
+  
+
+ 
+  typedef struct
+  {
+    q31_t A0;             
+    q31_t A1;             
+    q31_t A2;             
+    q31_t state[3];       
+    q31_t Kp;             
+    q31_t Ki;             
+    q31_t Kd;             
+
+  } arm_pid_instance_q31;
+
+  
+
+ 
+  typedef struct
+  {
+    float32_t A0;           
+    float32_t A1;           
+    float32_t A2;           
+    float32_t state[3];     
+    float32_t Kp;                
+    float32_t Ki;                
+    float32_t Kd;                
+  } arm_pid_instance_f32;
+
+
+
+  
+
+
+
+
+ 
+  void arm_pid_init_f32(
+  arm_pid_instance_f32 * S,
+  int32_t resetStateFlag);
+
+  
+
+
+
+ 
+  void arm_pid_reset_f32(
+  arm_pid_instance_f32 * S);
+
+
+  
+
+
+
+
+ 
+  void arm_pid_init_q31(
+  arm_pid_instance_q31 * S,
+  int32_t resetStateFlag);
+
+
+  
+
+
+
+ 
+
+  void arm_pid_reset_q31(
+  arm_pid_instance_q31 * S);
+
+  
+
+
+
+
+ 
+  void arm_pid_init_q15(
+  arm_pid_instance_q15 * S,
+  int32_t resetStateFlag);
+
+  
+
+
+
+ 
+  void arm_pid_reset_q15(
+  arm_pid_instance_q15 * S);
+
+
+  
+
+ 
+  typedef struct
+  {
+    uint32_t nValues;            
+    float32_t x1;                
+    float32_t xSpacing;          
+    float32_t *pYData;           
+  } arm_linear_interp_instance_f32;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;    
+    uint16_t numCols;    
+    float32_t *pData;    
+  } arm_bilinear_interp_instance_f32;
+
+   
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;    
+    uint16_t numCols;    
+    q31_t *pData;        
+  } arm_bilinear_interp_instance_q31;
+
+   
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;    
+    uint16_t numCols;    
+    q15_t *pData;        
+  } arm_bilinear_interp_instance_q15;
+
+   
+
+ 
+
+  typedef struct
+  {
+    uint16_t numRows;    
+    uint16_t numCols;    
+    q7_t *pData;                 
+  } arm_bilinear_interp_instance_q7;
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mult_q7(
+  q7_t * pSrcA,
+  q7_t * pSrcB,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mult_q15(
+  q15_t * pSrcA,
+  q15_t * pSrcB,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mult_q31(
+  q31_t * pSrcA,
+  q31_t * pSrcB,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_mult_f32(
+  float32_t * pSrcA,
+  float32_t * pSrcB,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+
+
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                  
+    uint8_t ifftFlag;                 
+    uint8_t bitReverseFlag;           
+    q15_t *pTwiddle;                      
+    uint16_t *pBitRevTable;           
+    uint16_t twidCoefModifier;        
+    uint16_t bitRevFactor;            
+  } arm_cfft_radix2_instance_q15;
+
+ 
+  arm_status arm_cfft_radix2_init_q15(
+  arm_cfft_radix2_instance_q15 * S,
+  uint16_t fftLen,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+ 
+  void arm_cfft_radix2_q15(
+  const arm_cfft_radix2_instance_q15 * S,
+  q15_t * pSrc);
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                  
+    uint8_t ifftFlag;                 
+    uint8_t bitReverseFlag;           
+    q15_t *pTwiddle;                  
+    uint16_t *pBitRevTable;           
+    uint16_t twidCoefModifier;        
+    uint16_t bitRevFactor;            
+  } arm_cfft_radix4_instance_q15;
+
+ 
+  arm_status arm_cfft_radix4_init_q15(
+  arm_cfft_radix4_instance_q15 * S,
+  uint16_t fftLen,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+ 
+  void arm_cfft_radix4_q15(
+  const arm_cfft_radix4_instance_q15 * S,
+  q15_t * pSrc);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                  
+    uint8_t ifftFlag;                 
+    uint8_t bitReverseFlag;           
+    q31_t *pTwiddle;                      
+    uint16_t *pBitRevTable;           
+    uint16_t twidCoefModifier;        
+    uint16_t bitRevFactor;            
+  } arm_cfft_radix2_instance_q31;
+
+ 
+  arm_status arm_cfft_radix2_init_q31(
+  arm_cfft_radix2_instance_q31 * S,
+  uint16_t fftLen,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+ 
+  void arm_cfft_radix2_q31(
+  const arm_cfft_radix2_instance_q31 * S,
+  q31_t * pSrc);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                  
+    uint8_t ifftFlag;                 
+    uint8_t bitReverseFlag;           
+    q31_t *pTwiddle;                  
+    uint16_t *pBitRevTable;           
+    uint16_t twidCoefModifier;        
+    uint16_t bitRevFactor;            
+  } arm_cfft_radix4_instance_q31;
+
+ 
+  void arm_cfft_radix4_q31(
+  const arm_cfft_radix4_instance_q31 * S,
+  q31_t * pSrc);
+
+ 
+  arm_status arm_cfft_radix4_init_q31(
+  arm_cfft_radix4_instance_q31 * S,
+  uint16_t fftLen,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                    
+    uint8_t ifftFlag;                   
+    uint8_t bitReverseFlag;             
+    float32_t *pTwiddle;                
+    uint16_t *pBitRevTable;             
+    uint16_t twidCoefModifier;          
+    uint16_t bitRevFactor;              
+    float32_t onebyfftLen;                  
+  } arm_cfft_radix2_instance_f32;
+
+ 
+  arm_status arm_cfft_radix2_init_f32(
+  arm_cfft_radix2_instance_f32 * S,
+  uint16_t fftLen,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+ 
+  void arm_cfft_radix2_f32(
+  const arm_cfft_radix2_instance_f32 * S,
+  float32_t * pSrc);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                    
+    uint8_t ifftFlag;                   
+    uint8_t bitReverseFlag;             
+    float32_t *pTwiddle;                
+    uint16_t *pBitRevTable;             
+    uint16_t twidCoefModifier;          
+    uint16_t bitRevFactor;              
+    float32_t onebyfftLen;                  
+  } arm_cfft_radix4_instance_f32;
+
+ 
+  arm_status arm_cfft_radix4_init_f32(
+  arm_cfft_radix4_instance_f32 * S,
+  uint16_t fftLen,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+ 
+  void arm_cfft_radix4_f32(
+  const arm_cfft_radix4_instance_f32 * S,
+  float32_t * pSrc);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                    
+    const q15_t *pTwiddle;              
+    const uint16_t *pBitRevTable;       
+    uint16_t bitRevLength;              
+  } arm_cfft_instance_q15;
+
+void arm_cfft_q15( 
+    const arm_cfft_instance_q15 * S, 
+    q15_t * p1,
+    uint8_t ifftFlag,
+    uint8_t bitReverseFlag);  
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                    
+    const q31_t *pTwiddle;              
+    const uint16_t *pBitRevTable;       
+    uint16_t bitRevLength;              
+  } arm_cfft_instance_q31;
+
+void arm_cfft_q31( 
+    const arm_cfft_instance_q31 * S, 
+    q31_t * p1,
+    uint8_t ifftFlag,
+    uint8_t bitReverseFlag);  
+  
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t fftLen;                    
+    const float32_t *pTwiddle;          
+    const uint16_t *pBitRevTable;       
+    uint16_t bitRevLength;              
+  } arm_cfft_instance_f32;
+
+  void arm_cfft_f32(
+  const arm_cfft_instance_f32 * S,
+  float32_t * p1,
+  uint8_t ifftFlag,
+  uint8_t bitReverseFlag);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint32_t fftLenReal;                       
+    uint8_t ifftFlagR;                         
+    uint8_t bitReverseFlagR;                   
+    uint32_t twidCoefRModifier;                
+    q15_t *pTwiddleAReal;                      
+    q15_t *pTwiddleBReal;                      
+    const arm_cfft_instance_q15 *pCfft;        
+  } arm_rfft_instance_q15;
+
+  arm_status arm_rfft_init_q15(
+  arm_rfft_instance_q15 * S,
+  uint32_t fftLenReal,
+  uint32_t ifftFlagR,
+  uint32_t bitReverseFlag);
+
+  void arm_rfft_q15(
+  const arm_rfft_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint32_t fftLenReal;                         
+    uint8_t ifftFlagR;                           
+    uint8_t bitReverseFlagR;                     
+    uint32_t twidCoefRModifier;                  
+    q31_t *pTwiddleAReal;                        
+    q31_t *pTwiddleBReal;                        
+    const arm_cfft_instance_q31 *pCfft;          
+  } arm_rfft_instance_q31;
+
+  arm_status arm_rfft_init_q31(
+  arm_rfft_instance_q31 * S,
+  uint32_t fftLenReal,
+  uint32_t ifftFlagR,
+  uint32_t bitReverseFlag);
+
+  void arm_rfft_q31(
+  const arm_rfft_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint32_t fftLenReal;                         
+    uint16_t fftLenBy2;                          
+    uint8_t ifftFlagR;                           
+    uint8_t bitReverseFlagR;                     
+    uint32_t twidCoefRModifier;                      
+    float32_t *pTwiddleAReal;                    
+    float32_t *pTwiddleBReal;                    
+    arm_cfft_radix4_instance_f32 *pCfft;         
+  } arm_rfft_instance_f32;
+
+  arm_status arm_rfft_init_f32(
+  arm_rfft_instance_f32 * S,
+  arm_cfft_radix4_instance_f32 * S_CFFT,
+  uint32_t fftLenReal,
+  uint32_t ifftFlagR,
+  uint32_t bitReverseFlag);
+
+  void arm_rfft_f32(
+  const arm_rfft_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst);
+
+  
+
+ 
+
+typedef struct
+  {
+    arm_cfft_instance_f32 Sint;       
+    uint16_t fftLenRFFT;                         
+	float32_t * pTwiddleRFFT;					 
+  } arm_rfft_fast_instance_f32 ;
+
+arm_status arm_rfft_fast_init_f32 (
+	arm_rfft_fast_instance_f32 * S,
+	uint16_t fftLen);
+
+void arm_rfft_fast_f32(
+  arm_rfft_fast_instance_f32 * S,
+  float32_t * p, float32_t * pOut,
+  uint8_t ifftFlag);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t N;                          
+    uint16_t Nby2;                       
+    float32_t normalize;                 
+    float32_t *pTwiddle;                 
+    float32_t *pCosFactor;               
+    arm_rfft_instance_f32 *pRfft;         
+    arm_cfft_radix4_instance_f32 *pCfft;  
+  } arm_dct4_instance_f32;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_dct4_init_f32(
+  arm_dct4_instance_f32 * S,
+  arm_rfft_instance_f32 * S_RFFT,
+  arm_cfft_radix4_instance_f32 * S_CFFT,
+  uint16_t N,
+  uint16_t Nby2,
+  float32_t normalize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_dct4_f32(
+  const arm_dct4_instance_f32 * S,
+  float32_t * pState,
+  float32_t * pInlineBuffer);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t N;                          
+    uint16_t Nby2;                       
+    q31_t normalize;                     
+    q31_t *pTwiddle;                     
+    q31_t *pCosFactor;                   
+    arm_rfft_instance_q31 *pRfft;         
+    arm_cfft_radix4_instance_q31 *pCfft;  
+  } arm_dct4_instance_q31;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_dct4_init_q31(
+  arm_dct4_instance_q31 * S,
+  arm_rfft_instance_q31 * S_RFFT,
+  arm_cfft_radix4_instance_q31 * S_CFFT,
+  uint16_t N,
+  uint16_t Nby2,
+  q31_t normalize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_dct4_q31(
+  const arm_dct4_instance_q31 * S,
+  q31_t * pState,
+  q31_t * pInlineBuffer);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t N;                          
+    uint16_t Nby2;                       
+    q15_t normalize;                     
+    q15_t *pTwiddle;                     
+    q15_t *pCosFactor;                   
+    arm_rfft_instance_q15 *pRfft;         
+    arm_cfft_radix4_instance_q15 *pCfft;  
+  } arm_dct4_instance_q15;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_dct4_init_q15(
+  arm_dct4_instance_q15 * S,
+  arm_rfft_instance_q15 * S_RFFT,
+  arm_cfft_radix4_instance_q15 * S_CFFT,
+  uint16_t N,
+  uint16_t Nby2,
+  q15_t normalize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_dct4_q15(
+  const arm_dct4_instance_q15 * S,
+  q15_t * pState,
+  q15_t * pInlineBuffer);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_add_f32(
+  float32_t * pSrcA,
+  float32_t * pSrcB,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_add_q7(
+  q7_t * pSrcA,
+  q7_t * pSrcB,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_add_q15(
+  q15_t * pSrcA,
+  q15_t * pSrcB,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_add_q31(
+  q31_t * pSrcA,
+  q31_t * pSrcB,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_sub_f32(
+  float32_t * pSrcA,
+  float32_t * pSrcB,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_sub_q7(
+  q7_t * pSrcA,
+  q7_t * pSrcB,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_sub_q15(
+  q15_t * pSrcA,
+  q15_t * pSrcB,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_sub_q31(
+  q31_t * pSrcA,
+  q31_t * pSrcB,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_scale_f32(
+  float32_t * pSrc,
+  float32_t scale,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_scale_q7(
+  q7_t * pSrc,
+  q7_t scaleFract,
+  int8_t shift,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_scale_q15(
+  q15_t * pSrc,
+  q15_t scaleFract,
+  int8_t shift,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_scale_q31(
+  q31_t * pSrc,
+  q31_t scaleFract,
+  int8_t shift,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_abs_q7(
+  q7_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_abs_f32(
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_abs_q15(
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_abs_q31(
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_dot_prod_f32(
+  float32_t * pSrcA,
+  float32_t * pSrcB,
+  uint32_t blockSize,
+  float32_t * result);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_dot_prod_q7(
+  q7_t * pSrcA,
+  q7_t * pSrcB,
+  uint32_t blockSize,
+  q31_t * result);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_dot_prod_q15(
+  q15_t * pSrcA,
+  q15_t * pSrcB,
+  uint32_t blockSize,
+  q63_t * result);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_dot_prod_q31(
+  q31_t * pSrcA,
+  q31_t * pSrcB,
+  uint32_t blockSize,
+  q63_t * result);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_shift_q7(
+  q7_t * pSrc,
+  int8_t shiftBits,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_shift_q15(
+  q15_t * pSrc,
+  int8_t shiftBits,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_shift_q31(
+  q31_t * pSrc,
+  int8_t shiftBits,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_offset_f32(
+  float32_t * pSrc,
+  float32_t offset,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_offset_q7(
+  q7_t * pSrc,
+  q7_t offset,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_offset_q15(
+  q15_t * pSrc,
+  q15_t offset,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_offset_q31(
+  q31_t * pSrc,
+  q31_t offset,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_negate_f32(
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_negate_q7(
+  q7_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_negate_q15(
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+
+  void arm_negate_q31(
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+  
+
+
+
+
+
+ 
+  void arm_copy_f32(
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_copy_q7(
+  q7_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_copy_q15(
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_copy_q31(
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+  
+
+
+
+
+
+ 
+  void arm_fill_f32(
+  float32_t value,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_fill_q7(
+  q7_t value,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_fill_q15(
+  q15_t value,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_fill_q31(
+  q31_t value,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_f32(
+  float32_t * pSrcA,
+  uint32_t srcALen,
+  float32_t * pSrcB,
+  uint32_t srcBLen,
+  float32_t * pDst);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+
+  void arm_conv_opt_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_fast_q15(
+			  q15_t * pSrcA,
+			 uint32_t srcALen,
+			  q15_t * pSrcB,
+			 uint32_t srcBLen,
+			 q15_t * pDst);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_fast_opt_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_q31(
+  q31_t * pSrcA,
+  uint32_t srcALen,
+  q31_t * pSrcB,
+  uint32_t srcBLen,
+  q31_t * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_fast_q31(
+  q31_t * pSrcA,
+  uint32_t srcALen,
+  q31_t * pSrcB,
+  uint32_t srcBLen,
+  q31_t * pDst);
+
+
+    
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_opt_q7(
+  q7_t * pSrcA,
+  uint32_t srcALen,
+  q7_t * pSrcB,
+  uint32_t srcBLen,
+  q7_t * pDst,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_conv_q7(
+  q7_t * pSrcA,
+  uint32_t srcALen,
+  q7_t * pSrcB,
+  uint32_t srcBLen,
+  q7_t * pDst);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_f32(
+  float32_t * pSrcA,
+  uint32_t srcALen,
+  float32_t * pSrcB,
+  uint32_t srcBLen,
+  float32_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints);
+
+    
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_opt_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_fast_q15(
+				        q15_t * pSrcA,
+				       uint32_t srcALen,
+				        q15_t * pSrcB,
+				       uint32_t srcBLen,
+				       q15_t * pDst,
+				       uint32_t firstIndex,
+				       uint32_t numPoints);
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_fast_opt_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_q31(
+  q31_t * pSrcA,
+  uint32_t srcALen,
+  q31_t * pSrcB,
+  uint32_t srcBLen,
+  q31_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_fast_q31(
+  q31_t * pSrcA,
+  uint32_t srcALen,
+  q31_t * pSrcB,
+  uint32_t srcBLen,
+  q31_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints);
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_opt_q7(
+  q7_t * pSrcA,
+  uint32_t srcALen,
+  q7_t * pSrcB,
+  uint32_t srcBLen,
+  q7_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_conv_partial_q7(
+  q7_t * pSrcA,
+  uint32_t srcALen,
+  q7_t * pSrcB,
+  uint32_t srcBLen,
+  q7_t * pDst,
+  uint32_t firstIndex,
+  uint32_t numPoints);
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t M;                       
+    uint16_t numTaps;                
+    q15_t *pCoeffs;                   
+    q15_t *pState;                    
+  } arm_fir_decimate_instance_q15;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t M;                   
+    uint16_t numTaps;            
+    q31_t *pCoeffs;               
+    q31_t *pState;                
+
+  } arm_fir_decimate_instance_q31;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t M;                           
+    uint16_t numTaps;                    
+    float32_t *pCoeffs;                   
+    float32_t *pState;                    
+
+  } arm_fir_decimate_instance_f32;
+
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_decimate_f32(
+  const arm_fir_decimate_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_decimate_init_f32(
+  arm_fir_decimate_instance_f32 * S,
+  uint16_t numTaps,
+  uint8_t M,
+  float32_t * pCoeffs,
+  float32_t * pState,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_decimate_q15(
+  const arm_fir_decimate_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_decimate_fast_q15(
+  const arm_fir_decimate_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_decimate_init_q15(
+  arm_fir_decimate_instance_q15 * S,
+  uint16_t numTaps,
+  uint8_t M,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_decimate_q31(
+  const arm_fir_decimate_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_decimate_fast_q31(
+  arm_fir_decimate_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_decimate_init_q31(
+  arm_fir_decimate_instance_q31 * S,
+  uint16_t numTaps,
+  uint8_t M,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  uint32_t blockSize);
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t L;                       
+    uint16_t phaseLength;            
+    q15_t *pCoeffs;                  
+    q15_t *pState;                   
+  } arm_fir_interpolate_instance_q15;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t L;                       
+    uint16_t phaseLength;            
+    q31_t *pCoeffs;                   
+    q31_t *pState;                    
+  } arm_fir_interpolate_instance_q31;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t L;                      
+    uint16_t phaseLength;           
+    float32_t *pCoeffs;              
+    float32_t *pState;               
+  } arm_fir_interpolate_instance_f32;
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_interpolate_q15(
+  const arm_fir_interpolate_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_interpolate_init_q15(
+  arm_fir_interpolate_instance_q15 * S,
+  uint8_t L,
+  uint16_t numTaps,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_interpolate_q31(
+  const arm_fir_interpolate_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_interpolate_init_q31(
+  arm_fir_interpolate_instance_q31 * S,
+  uint8_t L,
+  uint16_t numTaps,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_interpolate_f32(
+  const arm_fir_interpolate_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  arm_status arm_fir_interpolate_init_f32(
+  arm_fir_interpolate_instance_f32 * S,
+  uint8_t L,
+  uint16_t numTaps,
+  float32_t * pCoeffs,
+  float32_t * pState,
+  uint32_t blockSize);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t numStages;        
+    q63_t *pState;            
+    q31_t *pCoeffs;           
+    uint8_t postShift;        
+
+  } arm_biquad_cas_df1_32x64_ins_q31;
+
+
+  
+
+
+
+
+
+ 
+
+  void arm_biquad_cas_df1_32x64_q31(
+  const arm_biquad_cas_df1_32x64_ins_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cas_df1_32x64_init_q31(
+  arm_biquad_cas_df1_32x64_ins_q31 * S,
+  uint8_t numStages,
+  q31_t * pCoeffs,
+  q63_t * pState,
+  uint8_t postShift);
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t numStages;          
+    float32_t *pState;          
+    float32_t *pCoeffs;         
+  } arm_biquad_cascade_df2T_instance_f32;
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t numStages;          
+    float32_t *pState;          
+    float32_t *pCoeffs;         
+  } arm_biquad_cascade_stereo_df2T_instance_f32;
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint8_t numStages;          
+    float64_t *pState;          
+    float64_t *pCoeffs;         
+  } arm_biquad_cascade_df2T_instance_f64;
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df2T_f32(
+  const arm_biquad_cascade_df2T_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_stereo_df2T_f32(
+  const arm_biquad_cascade_stereo_df2T_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df2T_f64(
+  const arm_biquad_cascade_df2T_instance_f64 * S,
+  float64_t * pSrc,
+  float64_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df2T_init_f32(
+  arm_biquad_cascade_df2T_instance_f32 * S,
+  uint8_t numStages,
+  float32_t * pCoeffs,
+  float32_t * pState);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_stereo_df2T_init_f32(
+  arm_biquad_cascade_stereo_df2T_instance_f32 * S,
+  uint8_t numStages,
+  float32_t * pCoeffs,
+  float32_t * pState);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_biquad_cascade_df2T_init_f64(
+  arm_biquad_cascade_df2T_instance_f64 * S,
+  uint8_t numStages,
+  float64_t * pCoeffs,
+  float64_t * pState);
+
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numStages;                           
+    q15_t *pState;                                
+    q15_t *pCoeffs;                               
+  } arm_fir_lattice_instance_q15;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numStages;                           
+    q31_t *pState;                                
+    q31_t *pCoeffs;                               
+  } arm_fir_lattice_instance_q31;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numStages;                   
+    float32_t *pState;                    
+    float32_t *pCoeffs;                   
+  } arm_fir_lattice_instance_f32;
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_lattice_init_q15(
+  arm_fir_lattice_instance_q15 * S,
+  uint16_t numStages,
+  q15_t * pCoeffs,
+  q15_t * pState);
+
+
+  
+
+
+
+
+
+
+ 
+  void arm_fir_lattice_q15(
+  const arm_fir_lattice_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_lattice_init_q31(
+  arm_fir_lattice_instance_q31 * S,
+  uint16_t numStages,
+  q31_t * pCoeffs,
+  q31_t * pState);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_lattice_q31(
+  const arm_fir_lattice_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_lattice_init_f32(
+  arm_fir_lattice_instance_f32 * S,
+  uint16_t numStages,
+  float32_t * pCoeffs,
+  float32_t * pState);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_fir_lattice_f32(
+  const arm_fir_lattice_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numStages;                          
+    q15_t *pState;                               
+    q15_t *pkCoeffs;                             
+    q15_t *pvCoeffs;                             
+  } arm_iir_lattice_instance_q15;
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numStages;                          
+    q31_t *pState;                               
+    q31_t *pkCoeffs;                             
+    q31_t *pvCoeffs;                             
+  } arm_iir_lattice_instance_q31;
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numStages;                          
+    float32_t *pState;                           
+    float32_t *pkCoeffs;                         
+    float32_t *pvCoeffs;                         
+  } arm_iir_lattice_instance_f32;
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_iir_lattice_f32(
+  const arm_iir_lattice_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_iir_lattice_init_f32(
+  arm_iir_lattice_instance_f32 * S,
+  uint16_t numStages,
+  float32_t * pkCoeffs,
+  float32_t * pvCoeffs,
+  float32_t * pState,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_iir_lattice_q31(
+  const arm_iir_lattice_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_iir_lattice_init_q31(
+  arm_iir_lattice_instance_q31 * S,
+  uint16_t numStages,
+  q31_t * pkCoeffs,
+  q31_t * pvCoeffs,
+  q31_t * pState,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_iir_lattice_q15(
+  const arm_iir_lattice_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_iir_lattice_init_q15(
+  arm_iir_lattice_instance_q15 * S,
+  uint16_t numStages,
+  q15_t * pkCoeffs,
+  q15_t * pvCoeffs,
+  q15_t * pState,
+  uint32_t blockSize);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;     
+    float32_t *pState;    
+    float32_t *pCoeffs;   
+    float32_t mu;         
+  } arm_lms_instance_f32;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_f32(
+  const arm_lms_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pRef,
+  float32_t * pOut,
+  float32_t * pErr,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_init_f32(
+  arm_lms_instance_f32 * S,
+  uint16_t numTaps,
+  float32_t * pCoeffs,
+  float32_t * pState,
+  float32_t mu,
+  uint32_t blockSize);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;     
+    q15_t *pState;        
+    q15_t *pCoeffs;       
+    q15_t mu;             
+    uint32_t postShift;   
+  } arm_lms_instance_q15;
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_init_q15(
+  arm_lms_instance_q15 * S,
+  uint16_t numTaps,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  q15_t mu,
+  uint32_t blockSize,
+  uint32_t postShift);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_q15(
+  const arm_lms_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pRef,
+  q15_t * pOut,
+  q15_t * pErr,
+  uint32_t blockSize);
+
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;     
+    q31_t *pState;        
+    q31_t *pCoeffs;       
+    q31_t mu;             
+    uint32_t postShift;   
+
+  } arm_lms_instance_q31;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_q31(
+  const arm_lms_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pRef,
+  q31_t * pOut,
+  q31_t * pErr,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_init_q31(
+  arm_lms_instance_q31 * S,
+  uint16_t numTaps,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  q31_t mu,
+  uint32_t blockSize,
+  uint32_t postShift);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;      
+    float32_t *pState;     
+    float32_t *pCoeffs;    
+    float32_t mu;         
+    float32_t energy;     
+    float32_t x0;         
+  } arm_lms_norm_instance_f32;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_norm_f32(
+  arm_lms_norm_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pRef,
+  float32_t * pOut,
+  float32_t * pErr,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_norm_init_f32(
+  arm_lms_norm_instance_f32 * S,
+  uint16_t numTaps,
+  float32_t * pCoeffs,
+  float32_t * pState,
+  float32_t mu,
+  uint32_t blockSize);
+
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numTaps;      
+    q31_t *pState;         
+    q31_t *pCoeffs;        
+    q31_t mu;              
+    uint8_t postShift;     
+    q31_t *recipTable;     
+    q31_t energy;          
+    q31_t x0;              
+  } arm_lms_norm_instance_q31;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_norm_q31(
+  arm_lms_norm_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pRef,
+  q31_t * pOut,
+  q31_t * pErr,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_norm_init_q31(
+  arm_lms_norm_instance_q31 * S,
+  uint16_t numTaps,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  q31_t mu,
+  uint32_t blockSize,
+  uint8_t postShift);
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;     
+    q15_t *pState;         
+    q15_t *pCoeffs;        
+    q15_t mu;             
+    uint8_t postShift;    
+    q15_t *recipTable;    
+    q15_t energy;         
+    q15_t x0;             
+  } arm_lms_norm_instance_q15;
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_norm_q15(
+  arm_lms_norm_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pRef,
+  q15_t * pOut,
+  q15_t * pErr,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_lms_norm_init_q15(
+  arm_lms_norm_instance_q15 * S,
+  uint16_t numTaps,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  q15_t mu,
+  uint32_t blockSize,
+  uint8_t postShift);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_f32(
+  float32_t * pSrcA,
+  uint32_t srcALen,
+  float32_t * pSrcB,
+  uint32_t srcBLen,
+  float32_t * pDst);
+
+
+   
+
+
+
+
+
+
+
+
+ 
+  void arm_correlate_opt_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  q15_t * pScratch);
+
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_fast_q15(
+			       q15_t * pSrcA,
+			      uint32_t srcALen,
+			       q15_t * pSrcB,
+			      uint32_t srcBLen,
+			      q15_t * pDst);
+
+
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_fast_opt_q15(
+  q15_t * pSrcA,
+  uint32_t srcALen,
+  q15_t * pSrcB,
+  uint32_t srcBLen,
+  q15_t * pDst,
+  q15_t * pScratch);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_q31(
+  q31_t * pSrcA,
+  uint32_t srcALen,
+  q31_t * pSrcB,
+  uint32_t srcBLen,
+  q31_t * pDst);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_fast_q31(
+  q31_t * pSrcA,
+  uint32_t srcALen,
+  q31_t * pSrcB,
+  uint32_t srcBLen,
+  q31_t * pDst);
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_opt_q7(
+  q7_t * pSrcA,
+  uint32_t srcALen,
+  q7_t * pSrcB,
+  uint32_t srcBLen,
+  q7_t * pDst,
+  q15_t * pScratch1,
+  q15_t * pScratch2);
+
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_correlate_q7(
+  q7_t * pSrcA,
+  uint32_t srcALen,
+  q7_t * pSrcB,
+  uint32_t srcBLen,
+  q7_t * pDst);
+
+
+  
+
+ 
+  typedef struct
+  {
+    uint16_t numTaps;              
+    uint16_t stateIndex;           
+    float32_t *pState;             
+    float32_t *pCoeffs;            
+    uint16_t maxDelay;             
+    int32_t *pTapDelay;            
+  } arm_fir_sparse_instance_f32;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;              
+    uint16_t stateIndex;           
+    q31_t *pState;                 
+    q31_t *pCoeffs;                
+    uint16_t maxDelay;             
+    int32_t *pTapDelay;            
+  } arm_fir_sparse_instance_q31;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;              
+    uint16_t stateIndex;           
+    q15_t *pState;                 
+    q15_t *pCoeffs;                
+    uint16_t maxDelay;             
+    int32_t *pTapDelay;            
+  } arm_fir_sparse_instance_q15;
+
+  
+
+ 
+
+  typedef struct
+  {
+    uint16_t numTaps;              
+    uint16_t stateIndex;           
+    q7_t *pState;                  
+    q7_t *pCoeffs;                 
+    uint16_t maxDelay;             
+    int32_t *pTapDelay;            
+  } arm_fir_sparse_instance_q7;
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_f32(
+  arm_fir_sparse_instance_f32 * S,
+  float32_t * pSrc,
+  float32_t * pDst,
+  float32_t * pScratchIn,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_init_f32(
+  arm_fir_sparse_instance_f32 * S,
+  uint16_t numTaps,
+  float32_t * pCoeffs,
+  float32_t * pState,
+  int32_t * pTapDelay,
+  uint16_t maxDelay,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_q31(
+  arm_fir_sparse_instance_q31 * S,
+  q31_t * pSrc,
+  q31_t * pDst,
+  q31_t * pScratchIn,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_init_q31(
+  arm_fir_sparse_instance_q31 * S,
+  uint16_t numTaps,
+  q31_t * pCoeffs,
+  q31_t * pState,
+  int32_t * pTapDelay,
+  uint16_t maxDelay,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_q15(
+  arm_fir_sparse_instance_q15 * S,
+  q15_t * pSrc,
+  q15_t * pDst,
+  q15_t * pScratchIn,
+  q31_t * pScratchOut,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_init_q15(
+  arm_fir_sparse_instance_q15 * S,
+  uint16_t numTaps,
+  q15_t * pCoeffs,
+  q15_t * pState,
+  int32_t * pTapDelay,
+  uint16_t maxDelay,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_q7(
+  arm_fir_sparse_instance_q7 * S,
+  q7_t * pSrc,
+  q7_t * pDst,
+  q7_t * pScratchIn,
+  q31_t * pScratchOut,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+
+
+
+
+ 
+
+  void arm_fir_sparse_init_q7(
+  arm_fir_sparse_instance_q7 * S,
+  uint16_t numTaps,
+  q7_t * pCoeffs,
+  q7_t * pState,
+  int32_t * pTapDelay,
+  uint16_t maxDelay,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+ 
+
+  void arm_sin_cos_f32(
+  float32_t theta,
+  float32_t * pSinVal,
+  float32_t * pCcosVal);
+
+  
+
+
+
+
+
+ 
+
+  void arm_sin_cos_q31(
+  q31_t theta,
+  q31_t * pSinVal,
+  q31_t * pCosVal);
+
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_conj_f32(
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_conj_q31(
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_conj_q15(
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t numSamples);
+
+
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_mag_squared_f32(
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_mag_squared_q31(
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_mag_squared_q15(
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t numSamples);
+
+
+ 
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+  
+
+
+
+
+ 
+
+
+  static inline float32_t arm_pid_f32(
+  arm_pid_instance_f32 * S,
+  float32_t in)
+  {
+    float32_t out;
+
+     
+    out = (S->A0 * in) +
+      (S->A1 * S->state[0]) + (S->A2 * S->state[1]) + (S->state[2]);
+
+     
+    S->state[1] = S->state[0];
+    S->state[0] = in;
+    S->state[2] = out;
+
+     
+    return (out);
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  static inline q31_t arm_pid_q31(
+  arm_pid_instance_q31 * S,
+  q31_t in)
+  {
+    q63_t acc;
+    q31_t out;
+
+     
+    acc = (q63_t) S->A0 * in;
+
+     
+    acc += (q63_t) S->A1 * S->state[0];
+
+     
+    acc += (q63_t) S->A2 * S->state[1];
+
+     
+    out = (q31_t) (acc >> 31u);
+
+     
+    out += S->state[2];
+
+     
+    S->state[1] = S->state[0];
+    S->state[0] = in;
+    S->state[2] = out;
+
+     
+    return (out);
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  static inline q15_t arm_pid_q15(
+  arm_pid_instance_q15 * S,
+  q15_t in)
+  {
+    q63_t acc;
+    q15_t out;
+
+    int32_t __packed *vstate;
+
+     
+
+     
+    acc = (q31_t) __SMUAD(S->A0, in);
+
+     
+    vstate = ((int32_t __packed *)(S->state));
+    acc = __SMLALD(S->A1, (q31_t) *vstate, acc);
+
+
+     
+    acc += (q31_t) S->state[2] << 15;
+
+     
+    out = (q15_t) (__SSAT((acc >> 15), 16));
+
+     
+    S->state[1] = S->state[0];
+    S->state[0] = in;
+    S->state[2] = out;
+
+     
+    return (out);
+
+  }
+
+  
+
+ 
+
+
+  
+
+
+
+
+
+ 
+
+  arm_status arm_mat_inverse_f32(
+  const arm_matrix_instance_f32 * src,
+  arm_matrix_instance_f32 * dst);
+
+
+  
+
+
+
+
+
+ 
+
+  arm_status arm_mat_inverse_f64(
+  const arm_matrix_instance_f64 * src,
+  arm_matrix_instance_f64 * dst);
+
+
+
+  
+
+ 
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+  
+
+
+
+
+
+
+
+ 
+
+  static inline void arm_clarke_f32(
+  float32_t Ia,
+  float32_t Ib,
+  float32_t * pIalpha,
+  float32_t * pIbeta)
+  {
+     
+    *pIalpha = Ia;
+
+     
+    *pIbeta =
+      ((float32_t) 0.57735026919 * Ia + (float32_t) 1.15470053838 * Ib);
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  static inline void arm_clarke_q31(
+  q31_t Ia,
+  q31_t Ib,
+  q31_t * pIalpha,
+  q31_t * pIbeta)
+  {
+    q31_t product1, product2;                     
+
+     
+    *pIalpha = Ia;
+
+     
+    product1 = (q31_t) (((q63_t) Ia * 0x24F34E8B) >> 30);
+
+     
+    product2 = (q31_t) (((q63_t) Ib * 0x49E69D16) >> 30);
+
+     
+    *pIbeta = __QADD(product1, product2);
+  }
+
+  
+
+ 
+
+  
+
+
+
+
+
+ 
+  void arm_q7_to_q31(
+  q7_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+
+
+  
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+   
+
+
+
+
+
+
+ 
+
+
+  static inline void arm_inv_clarke_f32(
+  float32_t Ialpha,
+  float32_t Ibeta,
+  float32_t * pIa,
+  float32_t * pIb)
+  {
+     
+    *pIa = Ialpha;
+
+     
+    *pIb = -0.5 * Ialpha + (float32_t) 0.8660254039 *Ibeta;
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  static inline void arm_inv_clarke_q31(
+  q31_t Ialpha,
+  q31_t Ibeta,
+  q31_t * pIa,
+  q31_t * pIb)
+  {
+    q31_t product1, product2;                     
+
+     
+    *pIa = Ialpha;
+
+     
+    product1 = (q31_t) (((q63_t) (Ialpha) * (0x40000000)) >> 31);
+
+     
+    product2 = (q31_t) (((q63_t) (Ibeta) * (0x6ED9EBA1)) >> 31);
+
+     
+    *pIb = __QSUB(product2, product1);
+
+  }
+
+  
+
+ 
+
+  
+
+
+
+
+
+ 
+  void arm_q7_to_q15(
+  q7_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+
+
+  
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  static inline void arm_park_f32(
+  float32_t Ialpha,
+  float32_t Ibeta,
+  float32_t * pId,
+  float32_t * pIq,
+  float32_t sinVal,
+  float32_t cosVal)
+  {
+     
+    *pId = Ialpha * cosVal + Ibeta * sinVal;
+
+     
+    *pIq = -Ialpha * sinVal + Ibeta * cosVal;
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  static inline void arm_park_q31(
+  q31_t Ialpha,
+  q31_t Ibeta,
+  q31_t * pId,
+  q31_t * pIq,
+  q31_t sinVal,
+  q31_t cosVal)
+  {
+    q31_t product1, product2;                     
+    q31_t product3, product4;                     
+
+     
+    product1 = (q31_t) (((q63_t) (Ialpha) * (cosVal)) >> 31);
+
+     
+    product2 = (q31_t) (((q63_t) (Ibeta) * (sinVal)) >> 31);
+
+
+     
+    product3 = (q31_t) (((q63_t) (Ialpha) * (sinVal)) >> 31);
+
+     
+    product4 = (q31_t) (((q63_t) (Ibeta) * (cosVal)) >> 31);
+
+     
+    *pId = __QADD(product1, product2);
+
+     
+    *pIq = __QSUB(product4, product3);
+  }
+
+  
+
+ 
+
+  
+
+
+
+
+
+ 
+  void arm_q7_to_float(
+  q7_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+   
+
+
+
+
+
+
+
+
+ 
+
+  static inline void arm_inv_park_f32(
+  float32_t Id,
+  float32_t Iq,
+  float32_t * pIalpha,
+  float32_t * pIbeta,
+  float32_t sinVal,
+  float32_t cosVal)
+  {
+     
+    *pIalpha = Id * cosVal - Iq * sinVal;
+
+     
+    *pIbeta = Id * sinVal + Iq * cosVal;
+
+  }
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  static inline void arm_inv_park_q31(
+  q31_t Id,
+  q31_t Iq,
+  q31_t * pIalpha,
+  q31_t * pIbeta,
+  q31_t sinVal,
+  q31_t cosVal)
+  {
+    q31_t product1, product2;                     
+    q31_t product3, product4;                     
+
+     
+    product1 = (q31_t) (((q63_t) (Id) * (cosVal)) >> 31);
+
+     
+    product2 = (q31_t) (((q63_t) (Iq) * (sinVal)) >> 31);
+
+
+     
+    product3 = (q31_t) (((q63_t) (Id) * (sinVal)) >> 31);
+
+     
+    product4 = (q31_t) (((q63_t) (Iq) * (cosVal)) >> 31);
+
+     
+    *pIalpha = __QSUB(product1, product2);
+
+     
+    *pIbeta = __QADD(product4, product3);
+
+  }
+
+  
+
+ 
+
+
+  
+
+
+
+
+
+ 
+  void arm_q31_to_float(
+  q31_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+  
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+  
+
+
+
+
+
+ 
+
+  static inline float32_t arm_linear_interp_f32(
+  arm_linear_interp_instance_f32 * S,
+  float32_t x)
+  {
+
+    float32_t y;
+    float32_t x0, x1;                             
+    float32_t y0, y1;                             
+    float32_t xSpacing = S->xSpacing;             
+    int32_t i;                                    
+    float32_t *pYData = S->pYData;                
+
+     
+    i = (int32_t) ((x - S->x1) / xSpacing);
+
+    if(i < 0)
+    {
+       
+      y = pYData[0];
+    }
+    else if((uint32_t)i >= S->nValues)
+    {
+       
+      y = pYData[S->nValues - 1];
+    }
+    else
+    {
+       
+      x0 = S->x1 + i * xSpacing;
+      x1 = S->x1 + (i + 1) * xSpacing;
+
+       
+      y0 = pYData[i];
+      y1 = pYData[i + 1];
+
+       
+      y = y0 + (x - x0) * ((y1 - y0) / (x1 - x0));
+
+    }
+
+     
+    return (y);
+  }
+
+   
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  static inline q31_t arm_linear_interp_q31(
+  q31_t * pYData,
+  q31_t x,
+  uint32_t nValues)
+  {
+    q31_t y;                                      
+    q31_t y0, y1;                                 
+    q31_t fract;                                  
+    int32_t index;                                
+
+     
+     
+     
+    index = ((x & 0xFFF00000) >> 20);
+
+    if(index >= (int32_t)(nValues - 1))
+    {
+      return (pYData[nValues - 1]);
+    }
+    else if(index < 0)
+    {
+      return (pYData[0]);
+    }
+    else
+    {
+
+       
+       
+      fract = (x & 0x000FFFFF) << 11;
+
+       
+      y0 = pYData[index];
+      y1 = pYData[index + 1u];
+
+       
+      y = ((q31_t) ((q63_t) y0 * (0x7FFFFFFF - fract) >> 32));
+
+       
+      y += ((q31_t) (((q63_t) y1 * fract) >> 32));
+
+       
+      return (y << 1u);
+
+    }
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  static inline q15_t arm_linear_interp_q15(
+  q15_t * pYData,
+  q31_t x,
+  uint32_t nValues)
+  {
+    q63_t y;                                      
+    q15_t y0, y1;                                 
+    q31_t fract;                                  
+    int32_t index;                                
+
+     
+     
+     
+    index = ((x & 0xFFF00000) >> 20u);
+
+    if(index >= (int32_t)(nValues - 1))
+    {
+      return (pYData[nValues - 1]);
+    }
+    else if(index < 0)
+    {
+      return (pYData[0]);
+    }
+    else
+    {
+       
+       
+      fract = (x & 0x000FFFFF);
+
+       
+      y0 = pYData[index];
+      y1 = pYData[index + 1u];
+
+       
+      y = ((q63_t) y0 * (0xFFFFF - fract));
+
+       
+      y += ((q63_t) y1 * (fract));
+
+       
+      return (y >> 20);
+    }
+
+
+  }
+
+  
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  static inline q7_t arm_linear_interp_q7(
+  q7_t * pYData,
+  q31_t x,
+  uint32_t nValues)
+  {
+    q31_t y;                                      
+    q7_t y0, y1;                                  
+    q31_t fract;                                  
+    uint32_t index;                               
+
+     
+     
+     
+    if (x < 0)
+    {
+      return (pYData[0]);
+    }
+    index = (x >> 20) & 0xfff;
+
+
+    if(index >= (nValues - 1))
+    {
+      return (pYData[nValues - 1]);
+    }
+    else
+    {
+
+       
+       
+      fract = (x & 0x000FFFFF);
+
+       
+      y0 = pYData[index];
+      y1 = pYData[index + 1u];
+
+       
+      y = ((y0 * (0xFFFFF - fract)));
+
+       
+      y += (y1 * fract);
+
+       
+      return (y >> 20u);
+
+    }
+
+  }
+  
+
+ 
+
+  
+
+
+
+ 
+
+  float32_t arm_sin_f32(
+  float32_t x);
+
+  
+
+
+
+ 
+
+  q31_t arm_sin_q31(
+  q31_t x);
+
+  
+
+
+
+ 
+
+  q15_t arm_sin_q15(
+  q15_t x);
+
+  
+
+
+
+ 
+
+  float32_t arm_cos_f32(
+  float32_t x);
+
+  
+
+
+
+ 
+
+  q31_t arm_cos_q31(
+  q31_t x);
+
+  
+
+
+
+ 
+
+  q15_t arm_cos_q15(
+  q15_t x);
+
+
+  
+
+ 
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+  
+
+
+ 
+
+  
+
+
+
+
+
+ 
+
+  static inline arm_status arm_sqrt_f32(
+  float32_t in,
+  float32_t * pOut)
+  {
+    if(in >= 0.0f)
+    {
+
+
+      *pOut = sqrtf(in);
+
+      return (ARM_MATH_SUCCESS);
+    }
+    else
+    {
+      *pOut = 0.0f;
+      return (ARM_MATH_ARGUMENT_ERROR);
+    }
+
+  }
+
+
+  
+
+
+
+
+
+ 
+  arm_status arm_sqrt_q31(
+  q31_t in,
+  q31_t * pOut);
+
+  
+
+
+
+
+
+ 
+  arm_status arm_sqrt_q15(
+  q15_t in,
+  q15_t * pOut);
+
+  
+
+ 
+
+
+
+
+
+
+  
+
+ 
+
+  static inline void arm_circularWrite_f32(
+  int32_t * circBuffer,
+  int32_t L,
+  uint16_t * writeOffset,
+  int32_t bufferInc,
+  const int32_t * src,
+  int32_t srcInc,
+  uint32_t blockSize)
+  {
+    uint32_t i = 0u;
+    int32_t wOffset;
+
+    
+ 
+    wOffset = *writeOffset;
+
+     
+    i = blockSize;
+
+    while(i > 0u)
+    {
+       
+      circBuffer[wOffset] = *src;
+
+       
+      src += srcInc;
+
+       
+      wOffset += bufferInc;
+      if(wOffset >= L)
+        wOffset -= L;
+
+       
+      i--;
+    }
+
+     
+    *writeOffset = wOffset;
+  }
+
+
+
+  
+
+ 
+  static inline void arm_circularRead_f32(
+  int32_t * circBuffer,
+  int32_t L,
+  int32_t * readOffset,
+  int32_t bufferInc,
+  int32_t * dst,
+  int32_t * dst_base,
+  int32_t dst_length,
+  int32_t dstInc,
+  uint32_t blockSize)
+  {
+    uint32_t i = 0u;
+    int32_t rOffset, dst_end;
+
+    
+ 
+    rOffset = *readOffset;
+    dst_end = (int32_t) (dst_base + dst_length);
+
+     
+    i = blockSize;
+
+    while(i > 0u)
+    {
+       
+      *dst = circBuffer[rOffset];
+
+       
+      dst += dstInc;
+
+      if(dst == (int32_t *) dst_end)
+      {
+        dst = dst_base;
+      }
+
+       
+      rOffset += bufferInc;
+
+      if(rOffset >= L)
+      {
+        rOffset -= L;
+      }
+
+       
+      i--;
+    }
+
+     
+    *readOffset = rOffset;
+  }
+
+  
+
+ 
+
+  static inline void arm_circularWrite_q15(
+  q15_t * circBuffer,
+  int32_t L,
+  uint16_t * writeOffset,
+  int32_t bufferInc,
+  const q15_t * src,
+  int32_t srcInc,
+  uint32_t blockSize)
+  {
+    uint32_t i = 0u;
+    int32_t wOffset;
+
+    
+ 
+    wOffset = *writeOffset;
+
+     
+    i = blockSize;
+
+    while(i > 0u)
+    {
+       
+      circBuffer[wOffset] = *src;
+
+       
+      src += srcInc;
+
+       
+      wOffset += bufferInc;
+      if(wOffset >= L)
+        wOffset -= L;
+
+       
+      i--;
+    }
+
+     
+    *writeOffset = wOffset;
+  }
+
+
+
+  
+
+ 
+  static inline void arm_circularRead_q15(
+  q15_t * circBuffer,
+  int32_t L,
+  int32_t * readOffset,
+  int32_t bufferInc,
+  q15_t * dst,
+  q15_t * dst_base,
+  int32_t dst_length,
+  int32_t dstInc,
+  uint32_t blockSize)
+  {
+    uint32_t i = 0;
+    int32_t rOffset, dst_end;
+
+    
+ 
+    rOffset = *readOffset;
+
+    dst_end = (int32_t) (dst_base + dst_length);
+
+     
+    i = blockSize;
+
+    while(i > 0u)
+    {
+       
+      *dst = circBuffer[rOffset];
+
+       
+      dst += dstInc;
+
+      if(dst == (q15_t *) dst_end)
+      {
+        dst = dst_base;
+      }
+
+       
+      rOffset += bufferInc;
+
+      if(rOffset >= L)
+      {
+        rOffset -= L;
+      }
+
+       
+      i--;
+    }
+
+     
+    *readOffset = rOffset;
+  }
+
+
+  
+
+ 
+
+  static inline void arm_circularWrite_q7(
+  q7_t * circBuffer,
+  int32_t L,
+  uint16_t * writeOffset,
+  int32_t bufferInc,
+  const q7_t * src,
+  int32_t srcInc,
+  uint32_t blockSize)
+  {
+    uint32_t i = 0u;
+    int32_t wOffset;
+
+    
+ 
+    wOffset = *writeOffset;
+
+     
+    i = blockSize;
+
+    while(i > 0u)
+    {
+       
+      circBuffer[wOffset] = *src;
+
+       
+      src += srcInc;
+
+       
+      wOffset += bufferInc;
+      if(wOffset >= L)
+        wOffset -= L;
+
+       
+      i--;
+    }
+
+     
+    *writeOffset = wOffset;
+  }
+
+
+
+  
+
+ 
+  static inline void arm_circularRead_q7(
+  q7_t * circBuffer,
+  int32_t L,
+  int32_t * readOffset,
+  int32_t bufferInc,
+  q7_t * dst,
+  q7_t * dst_base,
+  int32_t dst_length,
+  int32_t dstInc,
+  uint32_t blockSize)
+  {
+    uint32_t i = 0;
+    int32_t rOffset, dst_end;
+
+    
+ 
+    rOffset = *readOffset;
+
+    dst_end = (int32_t) (dst_base + dst_length);
+
+     
+    i = blockSize;
+
+    while(i > 0u)
+    {
+       
+      *dst = circBuffer[rOffset];
+
+       
+      dst += dstInc;
+
+      if(dst == (q7_t *) dst_end)
+      {
+        dst = dst_base;
+      }
+
+       
+      rOffset += bufferInc;
+
+      if(rOffset >= L)
+      {
+        rOffset -= L;
+      }
+
+       
+      i--;
+    }
+
+     
+    *readOffset = rOffset;
+  }
+
+
+  
+
+
+
+
+
+ 
+
+  void arm_power_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q63_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_power_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_power_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q63_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_power_q7(
+  q7_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_mean_q7(
+  q7_t * pSrc,
+  uint32_t blockSize,
+  q7_t * pResult);
+
+  
+
+
+
+
+
+ 
+  void arm_mean_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q15_t * pResult);
+
+  
+
+
+
+
+
+ 
+  void arm_mean_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult);
+
+  
+
+
+
+
+
+ 
+  void arm_mean_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_var_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_var_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_var_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q15_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_rms_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_rms_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_rms_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q15_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_std_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_std_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_std_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q15_t * pResult);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_mag_f32(
+  float32_t * pSrc,
+  float32_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_mag_q31(
+  q31_t * pSrc,
+  q31_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+
+  void arm_cmplx_mag_q15(
+  q15_t * pSrc,
+  q15_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_dot_prod_q15(
+  q15_t * pSrcA,
+  q15_t * pSrcB,
+  uint32_t numSamples,
+  q31_t * realResult,
+  q31_t * imagResult);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_dot_prod_q31(
+  q31_t * pSrcA,
+  q31_t * pSrcB,
+  uint32_t numSamples,
+  q63_t * realResult,
+  q63_t * imagResult);
+
+  
+
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_dot_prod_f32(
+  float32_t * pSrcA,
+  float32_t * pSrcB,
+  uint32_t numSamples,
+  float32_t * realResult,
+  float32_t * imagResult);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_mult_real_q15(
+  q15_t * pSrcCmplx,
+  q15_t * pSrcReal,
+  q15_t * pCmplxDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_mult_real_q31(
+  q31_t * pSrcCmplx,
+  q31_t * pSrcReal,
+  q31_t * pCmplxDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_mult_real_f32(
+  float32_t * pSrcCmplx,
+  float32_t * pSrcReal,
+  float32_t * pCmplxDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_min_q7(
+  q7_t * pSrc,
+  uint32_t blockSize,
+  q7_t * result,
+  uint32_t * index);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_min_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q15_t * pResult,
+  uint32_t * pIndex);
+
+  
+
+
+
+
+
+
+ 
+  void arm_min_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult,
+  uint32_t * pIndex);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_min_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult,
+  uint32_t * pIndex);
+
+
+
+
+
+
+
+
+ 
+
+  void arm_max_q7(
+  q7_t * pSrc,
+  uint32_t blockSize,
+  q7_t * pResult,
+  uint32_t * pIndex);
+
+
+
+
+
+
+
+
+ 
+
+  void arm_max_q15(
+  q15_t * pSrc,
+  uint32_t blockSize,
+  q15_t * pResult,
+  uint32_t * pIndex);
+
+
+
+
+
+
+
+
+ 
+
+  void arm_max_q31(
+  q31_t * pSrc,
+  uint32_t blockSize,
+  q31_t * pResult,
+  uint32_t * pIndex);
+
+
+
+
+
+
+
+
+ 
+
+  void arm_max_f32(
+  float32_t * pSrc,
+  uint32_t blockSize,
+  float32_t * pResult,
+  uint32_t * pIndex);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_mult_cmplx_q15(
+  q15_t * pSrcA,
+  q15_t * pSrcB,
+  q15_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_mult_cmplx_q31(
+  q31_t * pSrcA,
+  q31_t * pSrcB,
+  q31_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+
+ 
+
+  void arm_cmplx_mult_cmplx_f32(
+  float32_t * pSrcA,
+  float32_t * pSrcB,
+  float32_t * pDst,
+  uint32_t numSamples);
+
+  
+
+
+
+
+
+ 
+  void arm_float_to_q31(
+  float32_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_float_to_q15(
+  float32_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_float_to_q7(
+  float32_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+ 
+  void arm_q31_to_q15(
+  q31_t * pSrc,
+  q15_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_q31_to_q7(
+  q31_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+  
+
+
+
+
+
+ 
+  void arm_q15_to_float(
+  q15_t * pSrc,
+  float32_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+ 
+  void arm_q15_to_q31(
+  q15_t * pSrc,
+  q31_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+
+
+
+
+ 
+  void arm_q15_to_q7(
+  q15_t * pSrc,
+  q7_t * pDst,
+  uint32_t blockSize);
+
+
+  
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+
+
+ 
+
+  
+
+
+
+
+
+
+ 
+
+
+  static inline float32_t arm_bilinear_interp_f32(
+  const arm_bilinear_interp_instance_f32 * S,
+  float32_t X,
+  float32_t Y)
+  {
+    float32_t out;
+    float32_t f00, f01, f10, f11;
+    float32_t *pData = S->pData;
+    int32_t xIndex, yIndex, index;
+    float32_t xdiff, ydiff;
+    float32_t b1, b2, b3, b4;
+
+    xIndex = (int32_t) X;
+    yIndex = (int32_t) Y;
+
+     
+     
+    if(xIndex < 0 || xIndex > (S->numRows - 1) || yIndex < 0
+       || yIndex > (S->numCols - 1))
+    {
+      return (0);
+    }
+
+     
+    index = (xIndex - 1) + (yIndex - 1) * S->numCols;
+
+
+     
+    f00 = pData[index];
+    f01 = pData[index + 1];
+
+     
+    index = (xIndex - 1) + (yIndex) * S->numCols;
+
+
+     
+    f10 = pData[index];
+    f11 = pData[index + 1];
+
+     
+    b1 = f00;
+    b2 = f01 - f00;
+    b3 = f10 - f00;
+    b4 = f00 - f01 - f10 + f11;
+
+     
+    xdiff = X - xIndex;
+
+     
+    ydiff = Y - yIndex;
+
+     
+    out = b1 + b2 * xdiff + b3 * ydiff + b4 * xdiff * ydiff;
+
+     
+    return (out);
+
+  }
+
+  
+
+
+
+
+
+
+ 
+
+  static inline q31_t arm_bilinear_interp_q31(
+  arm_bilinear_interp_instance_q31 * S,
+  q31_t X,
+  q31_t Y)
+  {
+    q31_t out;                                    
+    q31_t acc = 0;                                
+    q31_t xfract, yfract;                         
+    q31_t x1, x2, y1, y2;                         
+    int32_t rI, cI;                               
+    q31_t *pYData = S->pData;                     
+    uint32_t nCols = S->numCols;                  
+
+
+     
+     
+     
+    rI = ((X & 0xFFF00000) >> 20u);
+
+     
+     
+     
+    cI = ((Y & 0xFFF00000) >> 20u);
+
+     
+     
+    if(rI < 0 || rI > (S->numRows - 1) || cI < 0 || cI > (S->numCols - 1))
+    {
+      return (0);
+    }
+
+     
+     
+    xfract = (X & 0x000FFFFF) << 11u;
+
+     
+    x1 = pYData[(rI) + nCols * (cI)];
+    x2 = pYData[(rI) + nCols * (cI) + 1u];
+
+     
+     
+    yfract = (Y & 0x000FFFFF) << 11u;
+
+     
+    y1 = pYData[(rI) + nCols * (cI + 1)];
+    y2 = pYData[(rI) + nCols * (cI + 1) + 1u];
+
+     
+    out = ((q31_t) (((q63_t) x1 * (0x7FFFFFFF - xfract)) >> 32));
+    acc = ((q31_t) (((q63_t) out * (0x7FFFFFFF - yfract)) >> 32));
+
+     
+    out = ((q31_t) ((q63_t) x2 * (0x7FFFFFFF - yfract) >> 32));
+    acc += ((q31_t) ((q63_t) out * (xfract) >> 32));
+
+     
+    out = ((q31_t) ((q63_t) y1 * (0x7FFFFFFF - xfract) >> 32));
+    acc += ((q31_t) ((q63_t) out * (yfract) >> 32));
+
+     
+    out = ((q31_t) ((q63_t) y2 * (xfract) >> 32));
+    acc += ((q31_t) ((q63_t) out * (yfract) >> 32));
+
+     
+    return (acc << 2u);
+
+  }
+
+  
+
+
+
+
+
+ 
+
+  static inline q15_t arm_bilinear_interp_q15(
+  arm_bilinear_interp_instance_q15 * S,
+  q31_t X,
+  q31_t Y)
+  {
+    q63_t acc = 0;                                
+    q31_t out;                                    
+    q15_t x1, x2, y1, y2;                         
+    q31_t xfract, yfract;                         
+    int32_t rI, cI;                               
+    q15_t *pYData = S->pData;                     
+    uint32_t nCols = S->numCols;                  
+
+     
+     
+     
+    rI = ((X & 0xFFF00000) >> 20);
+
+     
+     
+     
+    cI = ((Y & 0xFFF00000) >> 20);
+
+     
+     
+    if(rI < 0 || rI > (S->numRows - 1) || cI < 0 || cI > (S->numCols - 1))
+    {
+      return (0);
+    }
+
+     
+     
+    xfract = (X & 0x000FFFFF);
+
+     
+    x1 = pYData[(rI) + nCols * (cI)];
+    x2 = pYData[(rI) + nCols * (cI) + 1u];
+
+
+     
+     
+    yfract = (Y & 0x000FFFFF);
+
+     
+    y1 = pYData[(rI) + nCols * (cI + 1)];
+    y2 = pYData[(rI) + nCols * (cI + 1) + 1u];
+
+     
+
+     
+     
+    out = (q31_t) (((q63_t) x1 * (0xFFFFF - xfract)) >> 4u);
+    acc = ((q63_t) out * (0xFFFFF - yfract));
+
+     
+    out = (q31_t) (((q63_t) x2 * (0xFFFFF - yfract)) >> 4u);
+    acc += ((q63_t) out * (xfract));
+
+     
+    out = (q31_t) (((q63_t) y1 * (0xFFFFF - xfract)) >> 4u);
+    acc += ((q63_t) out * (yfract));
+
+     
+    out = (q31_t) (((q63_t) y2 * (xfract)) >> 4u);
+    acc += ((q63_t) out * (yfract));
+
+     
+     
+    return (acc >> 36);
+
+  }
+
+  
+
+
+
+
+
+ 
+
+  static inline q7_t arm_bilinear_interp_q7(
+  arm_bilinear_interp_instance_q7 * S,
+  q31_t X,
+  q31_t Y)
+  {
+    q63_t acc = 0;                                
+    q31_t out;                                    
+    q31_t xfract, yfract;                         
+    q7_t x1, x2, y1, y2;                          
+    int32_t rI, cI;                               
+    q7_t *pYData = S->pData;                      
+    uint32_t nCols = S->numCols;                  
+
+     
+     
+     
+    rI = ((X & 0xFFF00000) >> 20);
+
+     
+     
+     
+    cI = ((Y & 0xFFF00000) >> 20);
+
+     
+     
+    if(rI < 0 || rI > (S->numRows - 1) || cI < 0 || cI > (S->numCols - 1))
+    {
+      return (0);
+    }
+
+     
+     
+    xfract = (X & 0x000FFFFF);
+
+     
+    x1 = pYData[(rI) + nCols * (cI)];
+    x2 = pYData[(rI) + nCols * (cI) + 1u];
+
+
+     
+     
+    yfract = (Y & 0x000FFFFF);
+
+     
+    y1 = pYData[(rI) + nCols * (cI + 1)];
+    y2 = pYData[(rI) + nCols * (cI + 1) + 1u];
+
+     
+    out = ((x1 * (0xFFFFF - xfract)));
+    acc = (((q63_t) out * (0xFFFFF - yfract)));
+
+     
+    out = ((x2 * (0xFFFFF - yfract)));
+    acc += (((q63_t) out * (xfract)));
+
+     
+    out = ((y1 * (0xFFFFF - xfract)));
+    acc += (((q63_t) out * (yfract)));
+
+     
+    out = ((y2 * (yfract)));
+    acc += (((q63_t) out * (xfract)));
+
+     
+    return (acc >> 40);
+
+  }
+
+  
+
+ 
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+   
+ 
+typedef int32_t  s32;
+typedef int16_t s16;
+typedef int8_t  s8;
+
+typedef const int32_t sc32;   
+typedef const int16_t sc16;   
+typedef const int8_t sc8;    
+
+typedef volatile int32_t  vs32;
+typedef volatile int16_t  vs16;
+typedef volatile int8_t   vs8;
+
+typedef volatile const int32_t vsc32;   
+typedef volatile const int16_t vsc16;   
+typedef volatile const int8_t vsc8;    
+
+typedef uint32_t  u32;
+typedef uint16_t u16;
+typedef uint8_t  u8;
+
+typedef const uint32_t uc32;   
+typedef const uint16_t uc16;   
+typedef const uint8_t uc8;    
+
+typedef volatile uint32_t  vu32;
+typedef volatile uint16_t vu16;
+typedef volatile uint8_t  vu8;
+
+typedef volatile const uint32_t vuc32;   
+typedef volatile const uint16_t vuc16;   
+typedef volatile const uint8_t vuc8;    
+
+typedef enum {RESET = 0, SET = !RESET} FlagStatus, ITStatus;
+
+typedef enum {DISABLE = 0, ENABLE = !DISABLE} FunctionalState;
+
+typedef enum {ERROR = 0, SUCCESS = !ERROR} ErrorStatus;
+
+typedef enum {FALSE = 0, TRUE = !FALSE} bool;
+
+
+
+
+ 
+
+
+
+    
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t SR;      
+  volatile uint32_t CR1;           
+  volatile uint32_t CR2;     
+  volatile uint32_t SMPR1;   
+  volatile uint32_t SMPR2;   
+  volatile uint32_t JOFR1;   
+  volatile uint32_t JOFR2;   
+  volatile uint32_t JOFR3;   
+  volatile uint32_t JOFR4;   
+  volatile uint32_t HTR;     
+  volatile uint32_t LTR;     
+  volatile uint32_t SQR1;    
+  volatile uint32_t SQR2;    
+  volatile uint32_t SQR3;    
+  volatile uint32_t JSQR;    
+  volatile uint32_t JDR1;    
+  volatile uint32_t JDR2;    
+  volatile uint32_t JDR3;    
+  volatile uint32_t JDR4;    
+  volatile uint32_t DR;      
+} ADC_TypeDef;
+
+typedef struct
+{
+  volatile uint32_t CSR;     
+  volatile uint32_t CCR;     
+  volatile uint32_t CDR;    
+ 
+} ADC_Common_TypeDef;
+
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t TIR;   
+  volatile uint32_t TDTR;  
+  volatile uint32_t TDLR;  
+  volatile uint32_t TDHR;  
+} CAN_TxMailBox_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t RIR;   
+  volatile uint32_t RDTR;  
+  volatile uint32_t RDLR;  
+  volatile uint32_t RDHR;  
+} CAN_FIFOMailBox_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t FR1;  
+  volatile uint32_t FR2;  
+} CAN_FilterRegister_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t              MCR;                  
+  volatile uint32_t              MSR;                  
+  volatile uint32_t              TSR;                  
+  volatile uint32_t              RF0R;                 
+  volatile uint32_t              RF1R;                 
+  volatile uint32_t              IER;                  
+  volatile uint32_t              ESR;                  
+  volatile uint32_t              BTR;                  
+  uint32_t                   RESERVED0[88];        
+  CAN_TxMailBox_TypeDef      sTxMailBox[3];        
+  CAN_FIFOMailBox_TypeDef    sFIFOMailBox[2];      
+  uint32_t                   RESERVED1[12];        
+  volatile uint32_t              FMR;                  
+  volatile uint32_t              FM1R;                 
+  uint32_t                   RESERVED2;            
+  volatile uint32_t              FS1R;                 
+  uint32_t                   RESERVED3;            
+  volatile uint32_t              FFA1R;                
+  uint32_t                   RESERVED4;            
+  volatile uint32_t              FA1R;                 
+  uint32_t                   RESERVED5[8];          
+  CAN_FilterRegister_TypeDef sFilterRegister[28];  
+} CAN_TypeDef;
+
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t DR;          
+  volatile uint8_t  IDR;         
+  uint8_t       RESERVED0;   
+  uint16_t      RESERVED1;   
+  volatile uint32_t CR;          
+} CRC_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;        
+  volatile uint32_t SWTRIGR;   
+  volatile uint32_t DHR12R1;   
+  volatile uint32_t DHR12L1;   
+  volatile uint32_t DHR8R1;    
+  volatile uint32_t DHR12R2;   
+  volatile uint32_t DHR12L2;   
+  volatile uint32_t DHR8R2;    
+  volatile uint32_t DHR12RD;   
+  volatile uint32_t DHR12LD;   
+  volatile uint32_t DHR8RD;    
+  volatile uint32_t DOR1;      
+  volatile uint32_t DOR2;      
+  volatile uint32_t SR;        
+} DAC_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t IDCODE;   
+  volatile uint32_t CR;       
+  volatile uint32_t APB1FZ;   
+  volatile uint32_t APB2FZ;   
+}DBGMCU_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;        
+  volatile uint32_t SR;        
+  volatile uint32_t RISR;      
+  volatile uint32_t IER;       
+  volatile uint32_t MISR;      
+  volatile uint32_t ICR;       
+  volatile uint32_t ESCR;      
+  volatile uint32_t ESUR;      
+  volatile uint32_t CWSTRTR;   
+  volatile uint32_t CWSIZER;   
+  volatile uint32_t DR;        
+} DCMI_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;      
+  volatile uint32_t NDTR;    
+  volatile uint32_t PAR;     
+  volatile uint32_t M0AR;    
+  volatile uint32_t M1AR;    
+  volatile uint32_t FCR;     
+} DMA_Stream_TypeDef;
+
+typedef struct
+{
+  volatile uint32_t LISR;    
+  volatile uint32_t HISR;    
+  volatile uint32_t LIFCR;   
+  volatile uint32_t HIFCR;   
+} DMA_TypeDef;
+ 
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;             
+  volatile uint32_t ISR;            
+  volatile uint32_t IFCR;           
+  volatile uint32_t FGMAR;          
+  volatile uint32_t FGOR;           
+  volatile uint32_t BGMAR;          
+  volatile uint32_t BGOR;           
+  volatile uint32_t FGPFCCR;        
+  volatile uint32_t FGCOLR;         
+  volatile uint32_t BGPFCCR;        
+  volatile uint32_t BGCOLR;         
+  volatile uint32_t FGCMAR;         
+  volatile uint32_t BGCMAR;         
+  volatile uint32_t OPFCCR;         
+  volatile uint32_t OCOLR;          
+  volatile uint32_t OMAR;           
+  volatile uint32_t OOR;            
+  volatile uint32_t NLR;            
+  volatile uint32_t LWR;            
+  volatile uint32_t AMTCR;          
+  uint32_t      RESERVED[236];  
+  volatile uint32_t FGCLUT[256];    
+  volatile uint32_t BGCLUT[256];    
+} DMA2D_TypeDef;
+
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t MACCR;
+  volatile uint32_t MACFFR;
+  volatile uint32_t MACHTHR;
+  volatile uint32_t MACHTLR;
+  volatile uint32_t MACMIIAR;
+  volatile uint32_t MACMIIDR;
+  volatile uint32_t MACFCR;
+  volatile uint32_t MACVLANTR;              
+  uint32_t      RESERVED0[2];
+  volatile uint32_t MACRWUFFR;              
+  volatile uint32_t MACPMTCSR;
+  uint32_t      RESERVED1[2];
+  volatile uint32_t MACSR;                  
+  volatile uint32_t MACIMR;
+  volatile uint32_t MACA0HR;
+  volatile uint32_t MACA0LR;
+  volatile uint32_t MACA1HR;
+  volatile uint32_t MACA1LR;
+  volatile uint32_t MACA2HR;
+  volatile uint32_t MACA2LR;
+  volatile uint32_t MACA3HR;
+  volatile uint32_t MACA3LR;                
+  uint32_t      RESERVED2[40];
+  volatile uint32_t MMCCR;                  
+  volatile uint32_t MMCRIR;
+  volatile uint32_t MMCTIR;
+  volatile uint32_t MMCRIMR;
+  volatile uint32_t MMCTIMR;                
+  uint32_t      RESERVED3[14];
+  volatile uint32_t MMCTGFSCCR;             
+  volatile uint32_t MMCTGFMSCCR;
+  uint32_t      RESERVED4[5];
+  volatile uint32_t MMCTGFCR;
+  uint32_t      RESERVED5[10];
+  volatile uint32_t MMCRFCECR;
+  volatile uint32_t MMCRFAECR;
+  uint32_t      RESERVED6[10];
+  volatile uint32_t MMCRGUFCR;
+  uint32_t      RESERVED7[334];
+  volatile uint32_t PTPTSCR;
+  volatile uint32_t PTPSSIR;
+  volatile uint32_t PTPTSHR;
+  volatile uint32_t PTPTSLR;
+  volatile uint32_t PTPTSHUR;
+  volatile uint32_t PTPTSLUR;
+  volatile uint32_t PTPTSAR;
+  volatile uint32_t PTPTTHR;
+  volatile uint32_t PTPTTLR;
+  volatile uint32_t RESERVED8;
+  volatile uint32_t PTPTSSR;
+  uint32_t      RESERVED9[565];
+  volatile uint32_t DMABMR;
+  volatile uint32_t DMATPDR;
+  volatile uint32_t DMARPDR;
+  volatile uint32_t DMARDLAR;
+  volatile uint32_t DMATDLAR;
+  volatile uint32_t DMASR;
+  volatile uint32_t DMAOMR;
+  volatile uint32_t DMAIER;
+  volatile uint32_t DMAMFBOCR;
+  volatile uint32_t DMARSWTR;
+  uint32_t      RESERVED10[8];
+  volatile uint32_t DMACHTDR;
+  volatile uint32_t DMACHRDR;
+  volatile uint32_t DMACHTBAR;
+  volatile uint32_t DMACHRBAR;
+} ETH_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t IMR;     
+  volatile uint32_t EMR;     
+  volatile uint32_t RTSR;    
+  volatile uint32_t FTSR;    
+  volatile uint32_t SWIER;   
+  volatile uint32_t PR;      
+} EXTI_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t ACR;       
+  volatile uint32_t KEYR;      
+  volatile uint32_t OPTKEYR;   
+  volatile uint32_t SR;        
+  volatile uint32_t CR;        
+  volatile uint32_t OPTCR;     
+  volatile uint32_t OPTCR1;    
+} FLASH_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t BTCR[8];        
+} FSMC_Bank1_TypeDef; 
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t BWTR[7];     
+} FSMC_Bank1E_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t PCR2;        
+  volatile uint32_t SR2;         
+  volatile uint32_t PMEM2;       
+  volatile uint32_t PATT2;       
+  uint32_t      RESERVED0;   
+  volatile uint32_t ECCR2;       
+} FSMC_Bank2_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t PCR3;        
+  volatile uint32_t SR3;         
+  volatile uint32_t PMEM3;       
+  volatile uint32_t PATT3;       
+  uint32_t      RESERVED0;   
+  volatile uint32_t ECCR3;       
+} FSMC_Bank3_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t PCR4;        
+  volatile uint32_t SR4;         
+  volatile uint32_t PMEM4;       
+  volatile uint32_t PATT4;       
+  volatile uint32_t PIO4;        
+} FSMC_Bank4_TypeDef; 
+
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t MODER;     
+  volatile uint32_t OTYPER;    
+  volatile uint32_t OSPEEDR;   
+  volatile uint32_t PUPDR;     
+  volatile uint32_t IDR;       
+  volatile uint32_t ODR;       
+  volatile uint16_t BSRRL;     
+  volatile uint16_t BSRRH;     
+  volatile uint32_t LCKR;      
+  volatile uint32_t AFR[2];    
+} GPIO_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t MEMRMP;        
+  volatile uint32_t PMC;           
+  volatile uint32_t EXTICR[4];     
+  uint32_t      RESERVED[2];    
+  volatile uint32_t CMPCR;         
+} SYSCFG_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint16_t CR1;         
+  uint16_t      RESERVED0;   
+  volatile uint16_t CR2;         
+  uint16_t      RESERVED1;   
+  volatile uint16_t OAR1;        
+  uint16_t      RESERVED2;   
+  volatile uint16_t OAR2;        
+  uint16_t      RESERVED3;   
+  volatile uint16_t DR;          
+  uint16_t      RESERVED4;   
+  volatile uint16_t SR1;         
+  uint16_t      RESERVED5;   
+  volatile uint16_t SR2;         
+  uint16_t      RESERVED6;   
+  volatile uint16_t CCR;         
+  uint16_t      RESERVED7;   
+  volatile uint16_t TRISE;       
+  uint16_t      RESERVED8;   
+  volatile uint16_t FLTR;        
+  uint16_t      RESERVED9;   
+} I2C_TypeDef;
+
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t KR;    
+  volatile uint32_t PR;    
+  volatile uint32_t RLR;   
+  volatile uint32_t SR;    
+} IWDG_TypeDef;
+
+
+
+ 
+  
+typedef struct
+{
+  uint32_t      RESERVED0[2];   
+  volatile uint32_t SSCR;           
+  volatile uint32_t BPCR;           
+  volatile uint32_t AWCR;           
+  volatile uint32_t TWCR;           
+  volatile uint32_t GCR;            
+  uint32_t      RESERVED1[2];   
+  volatile uint32_t SRCR;           
+  uint32_t      RESERVED2[1];   
+  volatile uint32_t BCCR;           
+  uint32_t      RESERVED3[1];   
+  volatile uint32_t IER;            
+  volatile uint32_t ISR;            
+  volatile uint32_t ICR;            
+  volatile uint32_t LIPCR;          
+  volatile uint32_t CPSR;           
+  volatile uint32_t CDSR;          
+} LTDC_TypeDef;  
+
+
+
+ 
+  
+typedef struct
+{  
+  volatile uint32_t CR;             
+  volatile uint32_t WHPCR;          
+  volatile uint32_t WVPCR;          
+  volatile uint32_t CKCR;           
+  volatile uint32_t PFCR;           
+  volatile uint32_t CACR;           
+  volatile uint32_t DCCR;           
+  volatile uint32_t BFCR;           
+  uint32_t      RESERVED0[2];   
+  volatile uint32_t CFBAR;          
+  volatile uint32_t CFBLR;          
+  volatile uint32_t CFBLNR;         
+  uint32_t      RESERVED1[3];   
+  volatile uint32_t CLUTWR;          
+
+} LTDC_Layer_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;    
+  volatile uint32_t CSR;   
+} PWR_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;             
+  volatile uint32_t PLLCFGR;        
+  volatile uint32_t CFGR;           
+  volatile uint32_t CIR;            
+  volatile uint32_t AHB1RSTR;       
+  volatile uint32_t AHB2RSTR;       
+  volatile uint32_t AHB3RSTR;       
+  uint32_t      RESERVED0;      
+  volatile uint32_t APB1RSTR;       
+  volatile uint32_t APB2RSTR;       
+  uint32_t      RESERVED1[2];   
+  volatile uint32_t AHB1ENR;        
+  volatile uint32_t AHB2ENR;        
+  volatile uint32_t AHB3ENR;        
+  uint32_t      RESERVED2;      
+  volatile uint32_t APB1ENR;        
+  volatile uint32_t APB2ENR;        
+  uint32_t      RESERVED3[2];   
+  volatile uint32_t AHB1LPENR;      
+  volatile uint32_t AHB2LPENR;      
+  volatile uint32_t AHB3LPENR;      
+  uint32_t      RESERVED4;      
+  volatile uint32_t APB1LPENR;      
+  volatile uint32_t APB2LPENR;      
+  uint32_t      RESERVED5[2];   
+  volatile uint32_t BDCR;           
+  volatile uint32_t CSR;            
+  uint32_t      RESERVED6[2];   
+  volatile uint32_t SSCGR;          
+  volatile uint32_t PLLI2SCFGR;     
+  volatile uint32_t PLLSAICFGR;     
+  volatile uint32_t DCKCFGR;        
+  volatile uint32_t CKGATENR;         
+  volatile uint32_t DCKCFGR2;         
+
+} RCC_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t TR;       
+  volatile uint32_t DR;       
+  volatile uint32_t CR;       
+  volatile uint32_t ISR;      
+  volatile uint32_t PRER;     
+  volatile uint32_t WUTR;     
+  volatile uint32_t CALIBR;   
+  volatile uint32_t ALRMAR;   
+  volatile uint32_t ALRMBR;   
+  volatile uint32_t WPR;      
+  volatile uint32_t SSR;      
+  volatile uint32_t SHIFTR;   
+  volatile uint32_t TSTR;     
+  volatile uint32_t TSDR;     
+  volatile uint32_t TSSSR;    
+  volatile uint32_t CALR;     
+  volatile uint32_t TAFCR;    
+  volatile uint32_t ALRMASSR; 
+  volatile uint32_t ALRMBSSR; 
+  uint32_t RESERVED7;     
+  volatile uint32_t BKP0R;    
+  volatile uint32_t BKP1R;    
+  volatile uint32_t BKP2R;    
+  volatile uint32_t BKP3R;    
+  volatile uint32_t BKP4R;    
+  volatile uint32_t BKP5R;    
+  volatile uint32_t BKP6R;    
+  volatile uint32_t BKP7R;    
+  volatile uint32_t BKP8R;    
+  volatile uint32_t BKP9R;    
+  volatile uint32_t BKP10R;   
+  volatile uint32_t BKP11R;   
+  volatile uint32_t BKP12R;   
+  volatile uint32_t BKP13R;   
+  volatile uint32_t BKP14R;   
+  volatile uint32_t BKP15R;   
+  volatile uint32_t BKP16R;   
+  volatile uint32_t BKP17R;   
+  volatile uint32_t BKP18R;   
+  volatile uint32_t BKP19R;   
+} RTC_TypeDef;
+
+
+
+
+ 
+  
+typedef struct
+{
+  volatile uint32_t GCR;       
+} SAI_TypeDef;
+
+typedef struct
+{
+  volatile uint32_t CR1;       
+  volatile uint32_t CR2;       
+  volatile uint32_t FRCR;      
+  volatile uint32_t SLOTR;     
+  volatile uint32_t IMR;       
+  volatile uint32_t SR;        
+  volatile uint32_t CLRFR;     
+  volatile uint32_t DR;        
+} SAI_Block_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t POWER;           
+  volatile uint32_t CLKCR;           
+  volatile uint32_t ARG;             
+  volatile uint32_t CMD;             
+  volatile const uint32_t  RESPCMD;         
+  volatile const uint32_t  RESP1;           
+  volatile const uint32_t  RESP2;           
+  volatile const uint32_t  RESP3;           
+  volatile const uint32_t  RESP4;           
+  volatile uint32_t DTIMER;          
+  volatile uint32_t DLEN;            
+  volatile uint32_t DCTRL;           
+  volatile const uint32_t  DCOUNT;          
+  volatile const uint32_t  STA;             
+  volatile uint32_t ICR;             
+  volatile uint32_t MASK;            
+  uint32_t      RESERVED0[2];    
+  volatile const uint32_t  FIFOCNT;         
+  uint32_t      RESERVED1[13];   
+  volatile uint32_t FIFO;            
+} SDIO_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint16_t CR1;         
+  uint16_t      RESERVED0;   
+  volatile uint16_t CR2;         
+  uint16_t      RESERVED1;   
+  volatile uint16_t SR;          
+  uint16_t      RESERVED2;   
+  volatile uint16_t DR;          
+  uint16_t      RESERVED3;   
+  volatile uint16_t CRCPR;       
+  uint16_t      RESERVED4;   
+  volatile uint16_t RXCRCR;      
+  uint16_t      RESERVED5;   
+  volatile uint16_t TXCRCR;      
+  uint16_t      RESERVED6;   
+  volatile uint16_t I2SCFGR;     
+  uint16_t      RESERVED7;   
+  volatile uint16_t I2SPR;       
+  uint16_t      RESERVED8;   
+} SPI_TypeDef;
+
+
+
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint16_t CR1;          
+  uint16_t      RESERVED0;    
+  volatile uint16_t CR2;          
+  uint16_t      RESERVED1;    
+  volatile uint16_t SMCR;         
+  uint16_t      RESERVED2;    
+  volatile uint16_t DIER;         
+  uint16_t      RESERVED3;    
+  volatile uint16_t SR;           
+  uint16_t      RESERVED4;    
+  volatile uint16_t EGR;          
+  uint16_t      RESERVED5;    
+  volatile uint16_t CCMR1;        
+  uint16_t      RESERVED6;    
+  volatile uint16_t CCMR2;        
+  uint16_t      RESERVED7;    
+  volatile uint16_t CCER;         
+  uint16_t      RESERVED8;    
+  volatile uint32_t CNT;          
+  volatile uint16_t PSC;          
+  uint16_t      RESERVED9;    
+  volatile uint32_t ARR;          
+  volatile uint16_t RCR;          
+  uint16_t      RESERVED10;   
+  volatile uint32_t CCR1;         
+  volatile uint32_t CCR2;         
+  volatile uint32_t CCR3;         
+  volatile uint32_t CCR4;         
+  volatile uint16_t BDTR;         
+  uint16_t      RESERVED11;   
+  volatile uint16_t DCR;          
+  uint16_t      RESERVED12;   
+  volatile uint16_t DMAR;         
+  uint16_t      RESERVED13;   
+  volatile uint16_t OR;           
+  uint16_t      RESERVED14;   
+} TIM_TypeDef;
+
+
+
+ 
+ 
+typedef struct
+{
+  volatile uint16_t SR;          
+  uint16_t      RESERVED0;   
+  volatile uint16_t DR;          
+  uint16_t      RESERVED1;   
+  volatile uint16_t BRR;         
+  uint16_t      RESERVED2;   
+  volatile uint16_t CR1;         
+  uint16_t      RESERVED3;   
+  volatile uint16_t CR2;         
+  uint16_t      RESERVED4;   
+  volatile uint16_t CR3;         
+  uint16_t      RESERVED5;   
+  volatile uint16_t GTPR;        
+  uint16_t      RESERVED6;   
+} USART_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;    
+  volatile uint32_t CFR;   
+  volatile uint32_t SR;    
+} WWDG_TypeDef;
+
+
+
+ 
+
+typedef struct
+{
+  volatile uint32_t CR;          
+  volatile uint32_t SR;          
+  volatile uint32_t DR;          
+  volatile uint32_t DOUT;        
+  volatile uint32_t DMACR;       
+  volatile uint32_t IMSCR;       
+  volatile uint32_t RISR;        
+  volatile uint32_t MISR;        
+  volatile uint32_t K0LR;        
+  volatile uint32_t K0RR;        
+  volatile uint32_t K1LR;        
+  volatile uint32_t K1RR;        
+  volatile uint32_t K2LR;        
+  volatile uint32_t K2RR;        
+  volatile uint32_t K3LR;        
+  volatile uint32_t K3RR;        
+  volatile uint32_t IV0LR;       
+  volatile uint32_t IV0RR;       
+  volatile uint32_t IV1LR;       
+  volatile uint32_t IV1RR;       
+  volatile uint32_t CSGCMCCM0R;  
+  volatile uint32_t CSGCMCCM1R;  
+  volatile uint32_t CSGCMCCM2R;  
+  volatile uint32_t CSGCMCCM3R;  
+  volatile uint32_t CSGCMCCM4R;  
+  volatile uint32_t CSGCMCCM5R;  
+  volatile uint32_t CSGCMCCM6R;  
+  volatile uint32_t CSGCMCCM7R;  
+  volatile uint32_t CSGCM0R;     
+  volatile uint32_t CSGCM1R;     
+  volatile uint32_t CSGCM2R;     
+  volatile uint32_t CSGCM3R;     
+  volatile uint32_t CSGCM4R;     
+  volatile uint32_t CSGCM5R;     
+  volatile uint32_t CSGCM6R;     
+  volatile uint32_t CSGCM7R;     
+} CRYP_TypeDef;
+
+
+
+ 
+  
+typedef struct 
+{
+  volatile uint32_t CR;                
+  volatile uint32_t DIN;               
+  volatile uint32_t STR;               
+  volatile uint32_t HR[5];             
+  volatile uint32_t IMR;               
+  volatile uint32_t SR;                
+       uint32_t RESERVED[52];      
+  volatile uint32_t CSR[54];           
+} HASH_TypeDef;
+
+
+
+ 
+  
+typedef struct 
+{
+  volatile uint32_t HR[8];       
+} HASH_DIGEST_TypeDef;
+
+
+
+ 
+  
+typedef struct 
+{
+  volatile uint32_t CR;   
+  volatile uint32_t SR;   
+  volatile uint32_t DR;   
+} RNG_TypeDef;
+
+
+
+ 
+  
+
+
+ 
+
+      
+
+
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+  
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+ 
+  
+  
+
+ 
+    
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+  
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+   
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+  
+
+ 
+
+  
+
+  
+
+  
+
+  
+
+  
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+ 
+                                                                     
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+                                             
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+                                                      
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+                                
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+  
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+ 
+
+ 
+                                     
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+   
+
+
+
+
+ 
+
+ 
+
+ 
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+ 
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+ 
+           
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+ 
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+   
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+
+ 
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+  
+ 
+
+ 
+
+ 
+
+  
+
+ 
+
+
+
+
+
+
+
+
+ 
+
+  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+   
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+  
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+  
+
+ 
+
+
+
+  
+typedef struct
+{
+  uint32_t ADC_Resolution;                
+                                    
+  FunctionalState ADC_ScanConvMode;       
+
+
+  
+  FunctionalState ADC_ContinuousConvMode; 
+
+ 
+  uint32_t ADC_ExternalTrigConvEdge;      
+
+
+ 
+  uint32_t ADC_ExternalTrigConv;          
+
+
+ 
+  uint32_t ADC_DataAlign;                 
+
+ 
+  uint8_t  ADC_NbrOfConversion;           
+
+
+ 
+}ADC_InitTypeDef;
+  
+
+
+  
+typedef struct 
+{
+  uint32_t ADC_Mode;                      
+
+                                               
+  uint32_t ADC_Prescaler;                 
+
+ 
+  uint32_t ADC_DMAAccessMode;             
+
+
+ 
+  uint32_t ADC_TwoSamplingDelay;          
+
+ 
+  
+}ADC_CommonInitTypeDef;
+
+
+ 
+
+
+
+  
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+                                     
+
+
+  
+
+
+
+
+  
+                                     
+
+
+  
+
+
+
+
+  
+                                      
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+                                            
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+ 
+   
+
+   
+void ADC_DeInit(void);
+
+ 
+void ADC_Init(ADC_TypeDef* ADCx, ADC_InitTypeDef* ADC_InitStruct);
+void ADC_StructInit(ADC_InitTypeDef* ADC_InitStruct);
+void ADC_CommonInit(ADC_CommonInitTypeDef* ADC_CommonInitStruct);
+void ADC_CommonStructInit(ADC_CommonInitTypeDef* ADC_CommonInitStruct);
+void ADC_Cmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+
+ 
+void ADC_AnalogWatchdogCmd(ADC_TypeDef* ADCx, uint32_t ADC_AnalogWatchdog);
+void ADC_AnalogWatchdogThresholdsConfig(ADC_TypeDef* ADCx, uint16_t HighThreshold,uint16_t LowThreshold);
+void ADC_AnalogWatchdogSingleChannelConfig(ADC_TypeDef* ADCx, uint8_t ADC_Channel);
+
+ 
+void ADC_TempSensorVrefintCmd(FunctionalState NewState);
+void ADC_VBATCmd(FunctionalState NewState);
+
+ 
+void ADC_RegularChannelConfig(ADC_TypeDef* ADCx, uint8_t ADC_Channel, uint8_t Rank, uint8_t ADC_SampleTime);
+void ADC_SoftwareStartConv(ADC_TypeDef* ADCx);
+FlagStatus ADC_GetSoftwareStartConvStatus(ADC_TypeDef* ADCx);
+void ADC_EOCOnEachRegularChannelCmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+void ADC_ContinuousModeCmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+void ADC_DiscModeChannelCountConfig(ADC_TypeDef* ADCx, uint8_t Number);
+void ADC_DiscModeCmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+uint16_t ADC_GetConversionValue(ADC_TypeDef* ADCx);
+uint32_t ADC_GetMultiModeConversionValue(void);
+
+ 
+void ADC_DMACmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+void ADC_DMARequestAfterLastTransferCmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+void ADC_MultiModeDMARequestAfterLastTransferCmd(FunctionalState NewState);
+
+ 
+void ADC_InjectedChannelConfig(ADC_TypeDef* ADCx, uint8_t ADC_Channel, uint8_t Rank, uint8_t ADC_SampleTime);
+void ADC_InjectedSequencerLengthConfig(ADC_TypeDef* ADCx, uint8_t Length);
+void ADC_SetInjectedOffset(ADC_TypeDef* ADCx, uint8_t ADC_InjectedChannel, uint16_t Offset);
+void ADC_ExternalTrigInjectedConvConfig(ADC_TypeDef* ADCx, uint32_t ADC_ExternalTrigInjecConv);
+void ADC_ExternalTrigInjectedConvEdgeConfig(ADC_TypeDef* ADCx, uint32_t ADC_ExternalTrigInjecConvEdge);
+void ADC_SoftwareStartInjectedConv(ADC_TypeDef* ADCx);
+FlagStatus ADC_GetSoftwareStartInjectedConvCmdStatus(ADC_TypeDef* ADCx);
+void ADC_AutoInjectedConvCmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+void ADC_InjectedDiscModeCmd(ADC_TypeDef* ADCx, FunctionalState NewState);
+uint16_t ADC_GetInjectedConversionValue(ADC_TypeDef* ADCx, uint8_t ADC_InjectedChannel);
+
+ 
+void ADC_ITConfig(ADC_TypeDef* ADCx, uint16_t ADC_IT, FunctionalState NewState);
+FlagStatus ADC_GetFlagStatus(ADC_TypeDef* ADCx, uint8_t ADC_FLAG);
+void ADC_ClearFlag(ADC_TypeDef* ADCx, uint8_t ADC_FLAG);
+ITStatus ADC_GetITStatus(ADC_TypeDef* ADCx, uint16_t ADC_IT);
+void ADC_ClearITPendingBit(ADC_TypeDef* ADCx, uint16_t ADC_IT);
+
+
+
+
+
+  
+
+
+
+  
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+  
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+   
+
+void CRC_ResetDR(void);
+uint32_t CRC_CalcCRC(uint32_t Data);
+uint32_t CRC_CalcBlockCRC(uint32_t pBuffer[], uint32_t BufferLength);
+uint32_t CRC_GetCRC(void);
+void CRC_SetIDRegister(uint8_t IDValue);
+uint8_t CRC_GetIDRegister(void);
+
+
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+  
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+  
+
+ 
+ 
+
+
+
+  
+
+
+
+
+  
+
+ 
+  
+uint32_t DBGMCU_GetREVID(void);
+uint32_t DBGMCU_GetDEVID(void);
+void DBGMCU_Config(uint32_t DBGMCU_Periph, FunctionalState NewState);
+void DBGMCU_APB1PeriphConfig(uint32_t DBGMCU_Periph, FunctionalState NewState);
+void DBGMCU_APB2PeriphConfig(uint32_t DBGMCU_Periph, FunctionalState NewState);
+
+
+
+
+
+  
+
+
+
+  
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+ 
+
+  
+
+ 
+
+ 
+
+
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+typedef struct
+{
+  uint32_t DMA_Channel;            
+ 
+ 
+  uint32_t DMA_PeripheralBaseAddr;  
+
+  uint32_t DMA_Memory0BaseAddr;    
+
+ 
+
+  uint32_t DMA_DIR;                
+
+ 
+
+  uint32_t DMA_BufferSize;         
+
+ 
+
+  uint32_t DMA_PeripheralInc;      
+ 
+
+  uint32_t DMA_MemoryInc;          
+ 
+
+  uint32_t DMA_PeripheralDataSize; 
+ 
+
+  uint32_t DMA_MemoryDataSize;     
+ 
+
+  uint32_t DMA_Mode;               
+
+
+ 
+
+  uint32_t DMA_Priority;           
+ 
+
+  uint32_t DMA_FIFOMode;          
+
+
+ 
+
+  uint32_t DMA_FIFOThreshold;      
+ 
+
+  uint32_t DMA_MemoryBurst;        
+
+
+ 
+
+  uint32_t DMA_PeripheralBurst;    
+
+
+   
+}DMA_InitTypeDef;
+
+ 
+
+
+
+ 
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+ 
+
+
+
+  
+
+
+
+ 
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+ 
+  
+
+  
+void DM

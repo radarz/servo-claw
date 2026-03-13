@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<userOverrides>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\3.7\inc\MC_PMSM_motor_param.h</path>
+    <encoding>GB2312</encoding>
+  </override>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\3.7\inc\stm32f10x_MCconf.h</path>
+    <encoding>GB2312</encoding>
+  </override>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\3.8\inc\MC_PMSM_motor_param.h</path>
+    <encoding>GB2312</encoding>
+  </override>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\3.91\inc\MC_PMSM_motor_param.h</path>
+    <encoding>GB2312</encoding>
+  </override>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\3.9\inc\MC_PMSM_motor_param.h</path>
+    <encoding>GB2312</encoding>
+  </override>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\5.0\bootloader\can_app.c</path>
+    <encoding>GB2312</encoding>
+  </override>
+  <override>
+    <path>E:\&#x4e34;&#x65F6;&#x5De5;&#x4F5C;&#x533A;\personal2\zhg\RBT\Program\RBTF4_BL\Project\5.1\inc\MC_PMSM_motor_param.h</path>
+    <encoding>GB2312</encoding>
+  </override>
+</userOverrides>
+
+

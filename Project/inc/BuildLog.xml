@@ -1,0 +1,165 @@
+<FOCGUI >
+<ARGS >
+<TemplatesDir >C:\Program Files\STMicroelectronics\FOCGUI Application\Templates\</TemplatesDir>
+<BuildLogFile >F:\临时工作区\Work\FOC 产品\F32 FOC\Program\FOC GUI\temp\BuildLog.xml</BuildLogFile>
+<BuildDateTime >03/07/13 - 15:12:01</BuildDateTime>
+</ARGS>
+<FOCDATA >
+<CONFIGURATION >
+<LIBRARY >
+<Id >1</Id>
+</LIBRARY>
+<SPEEDFEEDBACK >
+<QuadratureEncoder >FALSE</QuadratureEncoder>
+<HallSensors >FALSE</HallSensors>
+<NoSpeedSensors >TRUE</NoSpeedSensors>
+</SPEEDFEEDBACK>
+<FOCMETHODS >
+<FluxWeakening >FALSE</FluxWeakening>
+<FeedForwardCurrentRegulation >FALSE</FeedForwardCurrentRegulation>
+<InternalPMSMMaximunTxAStrategy >TRUE</InternalPMSMMaximunTxAStrategy>
+</FOCMETHODS>
+<CURRENTSENSINGTECHNIQUE >
+<IsolatedCurrentSensors >FALSE</IsolatedCurrentSensors>
+<ThreeShuntResistors >TRUE</ThreeShuntResistors>
+<SingleShuntResistor >FALSE</SingleShuntResistor>
+</CURRENTSENSINGTECHNIQUE>
+<BRAKETECHNIQUE >
+<EnableDCBusBrakeResistorManagement >FALSE</EnableDCBusBrakeResistorManagement>
+</BRAKETECHNIQUE>
+<PIDDIFFERENTIALTERMS >
+<CheckToEnableDifferentialTerm >FALSE</CheckToEnableDifferentialTerm>
+</PIDDIFFERENTIALTERMS>
+</CONFIGURATION>
+<MOTORANDHW >
+<CURRENTSENSINGNETWORK >
+<ShuntResistorValue min='0.001' max='10.000'>0.002</ShuntResistorValue>
+<AmplificationGain min='1.00' max='100.00'>10.48</AmplificationGain>
+<ICSGain min='0.001' max='10.000'>1.000</ICSGain>
+</CURRENTSENSINGNETWORK>
+<MB459BOARDPROTECTION >
+<OverTemperatureThreshold min='30' max='85'>60</OverTemperatureThreshold>
+<TemperatureHysteresis min='3' max='15'>5</TemperatureHysteresis>
+<UnderVoltageThreshold min='15' max='46'>18</UnderVoltageThreshold>
+<OverVoltageThreshold min='18' max='46'>46</OverVoltageThreshold>
+</MB459BOARDPROTECTION>
+<MOTORCHARACTERISTICS >
+<R min='0.01' max='150.00'>0.14</R>
+<Ld min='0.01' max='0.20'>0.10</Ld>
+<Lq min='0.01' max='500.00'>0.20</Lq>
+<RatedCurrent min='0.05' max='78.75'>20.00</RatedCurrent>
+<Ke min='0.01' max='500.00'>32.72</Ke>
+<PolePairs min='1' max='100'>10</PolePairs>
+<MotorMaxSpeed min='1' max='190000'>1100</MotorMaxSpeed>
+</MOTORCHARACTERISTICS>
+<VOLTAGESENSINGNETWORK >
+<DCBusVoltage min='3.0' max='350.0'>36.0</DCBusVoltage>
+<DCBusVoltagePartitioning min='0.0001' max='1.0000'>0.0637</DCBusVoltagePartitioning>
+</VOLTAGESENSINGNETWORK>
+</MOTORANDHW>
+<CONTROLSETTINGS >
+<DRIVINGSETTINGS >
+<PWMFrequency min='4000' max='32000'>14400</PWMFrequency>
+<DeadTime min='500' max='3500'>800</DeadTime>
+</DRIVINGSETTINGS>
+<SPEEDREGULATIONCONTROLRATE >
+<SpeedRegulationControlRate >1.0</SpeedRegulationControlRate>
+</SPEEDREGULATIONCONTROLRATE>
+<TORQUEANDFLUXCONTROLRATE >
+<TorqueAndFluxControlRate >1</TorqueAndFluxControlRate>
+</TORQUEANDFLUXCONTROLRATE>
+<TORQUEANDFLUXCONTROLLER >
+<CutOffFrequency min='100' max='15000'>6000</CutOffFrequency>
+<TORQUE >
+<TorquePDividend min='0' max='32767'>50</TorquePDividend>
+<TorquePDivisor min='1' max='32768'>512</TorquePDivisor>
+<TorqueIDividend min='0' max='32767'>150</TorqueIDividend>
+<TorqueIDivisor min='1' max='32768'>16384</TorqueIDivisor>
+<TorqueDDividend min='0' max='32767'>100</TorqueDDividend>
+<TorqueDDivisor min='1' max='32768'>8192</TorqueDDivisor>
+<TorqueInitRef min='0.00' max='20.00'>0.40</TorqueInitRef>
+</TORQUE>
+<FLUX >
+<FluxPDividend min='0' max='32767'>1200</FluxPDividend>
+<FluxPDivisor min='1' max='32768'>512</FluxPDivisor>
+<FluxIDividend min='0' max='32767'>3735</FluxIDividend>
+<FluxIDivisor min='1' max='32768'>16384</FluxIDivisor>
+<FluxDDividend min='0' max='32767'>100</FluxDDividend>
+<FluxDDivisor min='1' max='32768'>8192</FluxDDivisor>
+<FluxInitRef min='0.00' max='20.00'>0.00</FluxInitRef>
+</FLUX>
+</TORQUEANDFLUXCONTROLLER>
+<SPEEDCONTROLLER >
+<SpeedPDividend min='0' max='32767'>0</SpeedPDividend>
+<SpeedPDivisor min='1' max='32768'>16</SpeedPDivisor>
+<SpeedIDividend min='0' max='32767'>10</SpeedIDividend>
+<SpeedIDivisor min='1' max='32768'>256</SpeedIDivisor>
+<SpeedDDividend min='0' max='32767'>0</SpeedDDividend>
+<SpeedDDivisor min='1' max='32768'>16</SpeedDDivisor>
+<SpeedInitRef min='1' max='1100'>60</SpeedInitRef>
+</SPEEDCONTROLLER>
+<FLUXWEAKENINGCONTROLLER >
+<FluxWeakeningControllerPDividend min='1' max='32767'>3000</FluxWeakeningControllerPDividend>
+<FluxWeakeningControllerPDivisor min='1' max='32768'>32768</FluxWeakeningControllerPDivisor>
+<FluxWeakeningControllerIDividend min='1' max='32767'>5000</FluxWeakeningControllerIDividend>
+<FluxWeakeningControllerIDivisor min='1' max='32768'>32768</FluxWeakeningControllerIDivisor>
+<FluxWeakeningControllerVoltageLimit min='60.0' max='100.0'>98.5</FluxWeakeningControllerVoltageLimit>
+</FLUXWEAKENINGCONTROLLER>
+</CONTROLSETTINGS>
+<DEBUG >
+<AUXILIARYSPEEDFEEDBACK >
+<ViewEncoderFeedback >FALSE</ViewEncoderFeedback>
+<ViewHallSensorsFeedback >FALSE</ViewHallSensorsFeedback>
+<None >TRUE</None>
+<EnableObserverGainTuning >TRUE</EnableObserverGainTuning>
+</AUXILIARYSPEEDFEEDBACK>
+<EnableDACFunctionality >FALSE</EnableDACFunctionality>
+<FLUXANDTORQUEPIDTUNINGMODALITY >
+<EnableModality >FALSE</EnableModality>
+<SquareWavePeriod min='1' max='65535'>2000</SquareWavePeriod>
+</FLUXANDTORQUEPIDTUNINGMODALITY>
+</DEBUG>
+<SPEEDFEEDBACK >
+<STARTUPSETTINGS >
+<SpeedRampDuration min='1' max='65535'>1500</SpeedRampDuration>
+<SpeedRampFinalValue min='0' max='65535'>110</SpeedRampFinalValue>
+<CurrentRampInitialValue min='0.00' max='6.00'>6.00</CurrentRampInitialValue>
+<CurrentRampFinalValue min='6.00' max='20.00'>6.00</CurrentRampFinalValue>
+<CurrentRampDuration min='1' max='1500'>10</CurrentRampDuration>
+<ConsinstencyThreshold min='1' max='65535'>100</ConsinstencyThreshold>
+</STARTUPSETTINGS>
+<SPEEDMEASUREMENTERRORSMANAGEMENT >
+<VarianceThreshold min='0.00' max='100.00'>20.00</VarianceThreshold>
+<MinMechanicalSpeed min='1' max='30000'>60</MinMechanicalSpeed>
+<MaxErrorsNumber min='1' max='255'>10</MaxErrorsNumber>
+</SPEEDMEASUREMENTERRORSMANAGEMENT>
+<IncludeAlignmentBeforeStartUp >FALSE</IncludeAlignmentBeforeStartUp>
+<ALIGNMENTSETTINGS >
+<Duration min='1' max='65535'>700</Duration>
+<AlignmentAngle min='0' max='359'>90</AlignmentAngle>
+<Current min='0.05' max='20.00'>1.95</Current>
+</ALIGNMENTSETTINGS>
+<APRIORICOMPUTEDGAINS >
+<GainsComputation >TRUE</GainsComputation>
+<K1 min='-2147483648' max='2147483647'>-21075</K1>
+<K2 min='-2147483648' max='2147483647'>23706</K2>
+<PLLPDividend min='0' max='32767'>406</PLLPDividend>
+<PLLPDivisor min='16384' max='16384'>16384</PLLPDivisor>
+<PLLIDividend min='0' max='32767'>79</PLLIDividend>
+<PLLIDivisor min='262144' max='262144'>262144</PLLIDivisor>
+</APRIORICOMPUTEDGAINS>
+</SPEEDFEEDBACK>
+<CURRENTSENSING >
+<NOISEPARAMETERS >
+<Tnoise min='0' max='10000'>2550</Tnoise>
+<Trise min='0' max='10000'>2550</Trise>
+</NOISEPARAMETERS>
+<ADCONVERTERSAMPLINGTIME >
+<ADConverterSamplingTime >TRUE</ADConverterSamplingTime>
+</ADCONVERTERSAMPLINGTIME>
+<MAXIMUMAVAILABLEMODULATIONINDEX >
+<MaximumAvailableModulationIndex min='72' max='100'>98</MaximumAvailableModulationIndex>
+</MAXIMUMAVAILABLEMODULATIONINDEX>
+</CURRENTSENSING>
+</FOCDATA>
+</FOCGUI>

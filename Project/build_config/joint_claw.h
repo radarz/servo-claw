@@ -1,0 +1,1 @@
+#define MOTOR_TYPE CLAW2//

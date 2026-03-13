@@ -1,0 +1,29 @@
+stages:
+- build
+
+dev:
+  stage: build
+  script:
+  - ./Project/make_joint_package.bat dev
+  only:
+  - dev
+  tags:
+    ['win10']
+
+test:
+  stage: build
+  script:
+  - ./Project/make_joint_package.bat test
+  only:
+  - test
+  tags:
+    ['win10']
+
+master:
+  stage: build
+  script:
+  - ./Project/make_joint_package.bat master
+  only:
+  - master
+  tags:
+    ['win10']
